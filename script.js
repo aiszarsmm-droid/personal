@@ -161,7 +161,17 @@
     }
     requestAnimationFrame(step);
   }
-  var tiles = document.querySelectorAll('.tile, #map');
+  function yearRun(el) {
+    if (!el) return;
+    var y = 2020;
+    el.textContent = y;
+    var t = setInterval(function () {
+      y += 1; el.textContent = y;
+      el.classList.remove('tick'); void el.offsetWidth; el.classList.add('tick');
+      if (y >= 2026) clearInterval(t);
+    }, 260);
+  }
+  var tiles = document.querySelectorAll('.tile, #map, #human');
   if (still || !('IntersectionObserver' in window)) {
     tiles.forEach(function (t) { t.classList.add('is-on'); });
   } else {
@@ -171,6 +181,7 @@
         tio.unobserve(en.target);
         en.target.classList.add('is-on');
         en.target.querySelectorAll('[data-count]').forEach(countTo);
+        if (en.target.id === 'human') yearRun(en.target.querySelector('.human__year'));
       });
     }, { threshold: 0.35 });
     tiles.forEach(function (t) { tio.observe(t); });
