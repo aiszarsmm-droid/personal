@@ -146,7 +146,7 @@ def page(slug, c, others):
 <meta property="og:image" content="{esc(rel(c["cover"]))}">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Unbounded:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../styles.css">
 </head>
 <body class="cpage-body" data-title-en="{esc(title_en)} — case study by Aisylu Zaripova" data-desc-en="{esc(c.get("lead_en", ""))}">
