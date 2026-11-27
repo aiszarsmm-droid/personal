@@ -12,36 +12,43 @@
   [
    "35 000+",
    "охват трёх рекламных Reels",
-   "reach of three ad Reels"
+   "reach of three ad Reels",
+   "35,000+"
   ],
   [
    "34 500+",
    "воспроизведений",
-   "plays"
+   "plays",
+   "34,500+"
   ],
   [
    "€0,26",
    "за просмотр целевой страницы",
-   "per landing page view"
+   "per landing page view",
+   "€0.26"
   ],
   [
    "€1,99",
    "за нового подписчика",
-   "per new follower"
+   "per new follower",
+   "€1.99"
   ]
  ],
  "blocks": [
   {
    "t": "h2",
-   "html": "Задача"
+   "html": "Задача",
+   "html_en": "The goal"
   },
   {
    "t": "p",
-   "html": "Соцсети NFO vitamins запускались с нуля. Начали с аудитории США, а затем перешли на Европу — Великобританию и Германию. Нужно было показать продукт живо и по-человечески и проверить рекламой, какие ролики и аудитории работают лучше всего."
+   "html": "Соцсети NFO vitamins запускались с нуля. Начали с аудитории США, а затем перешли на Европу — Великобританию и Германию. Нужно было показать продукт живо и по-человечески и проверить рекламой, какие ролики и аудитории работают лучше всего.",
+   "html_en": "NFO vitamins launched its social media from scratch. We started with a US audience and then moved to Europe: the UK and Germany. The job was to show the product in a lively, human way and use ads to find which videos and audiences worked best."
   },
   {
    "t": "h2",
-   "html": "Что я сделала"
+   "html": "Что я сделала",
+   "html_en": "What I did"
   },
   {
    "t": "ul",
@@ -51,15 +58,24 @@
     "UGC на английском языке и 21-дневный челлендж с витаминами",
     "Работа с инфлюенсерами",
     "Ведение аккаунта и таргетированная реклама"
+   ],
+   "items_en": [
+    "A promotion strategy from scratch",
+    "Content and design: Reels, posts, Stories",
+    "UGC in English and a 21-day vitamin challenge",
+    "Work with influencers",
+    "Account management and paid social"
    ]
   },
   {
    "t": "h2",
-   "html": "Три Reels, которые мы продвигали"
+   "html": "Три Reels, которые мы продвигали",
+   "html_en": "Three Reels we promoted"
   },
   {
    "t": "p",
-   "html": "Каждый ролик решал свою задачу и шёл на свою аудиторию: сначала США, потом Великобритания. Вот что показала статистика:"
+   "html": "Каждый ролик решал свою задачу и шёл на свою аудиторию: сначала США, потом Великобритания. Вот что показала статистика:",
+   "html_en": "Each video had its own job and its own audience: first the USA, then the UK. Here’s what the stats showed:"
   },
   {
    "t": "ul",
@@ -67,6 +83,11 @@
     "«Join the Healthy Era This Summer!» — 10 144 охвата, 16 081 воспроизведение, 449 взаимодействий и 258 визитов в профиль по €0,41",
     "«Struggling to stick with your health goals?» — 17 335 охвата и 4 725 воспроизведений, аудитория США",
     "«21-Day Vitamin Challenge Results!» — 8 151 охват, 13 731 воспроизведение и 294 визита в профиль по €0,58, аудитория Великобритании"
+   ],
+   "items_en": [
+    "“Join the Healthy Era This Summer!”: 10,144 reach, 16,081 plays, 449 interactions and 258 profile visits at €0.41 each",
+    "“Struggling to stick with your health goals?”: 17,335 reach and 4,725 plays, US audience",
+    "“21-Day Vitamin Challenge Results!”: 8,151 reach, 13,731 plays and 294 profile visits at €0.58 each, UK audience"
    ]
   },
   {
@@ -95,11 +116,13 @@
   },
   {
    "t": "h2",
-   "html": "Тест рекламы на трафик"
+   "html": "Тест рекламы на трафик",
+   "html_en": "A traffic ad test"
   },
   {
    "t": "p",
-   "html": "На старте, когда работали с США, отдельно проверили кампанию на переходы: 4 группы объявлений по регионам страны, по €4,50 в день на каждую."
+   "html": "На старте, когда работали с США, отдельно проверили кампанию на переходы: 4 группы объявлений по регионам страны, по €4,50 в день на каждую.",
+   "html_en": "At the start, while we were working with the USA, we tested a separate campaign for clicks: 4 ad sets by region, €4.50 a day each."
   },
   {
    "t": "ul",
@@ -107,6 +130,11 @@
     "13 885 показов и 10 356 охваченных аккаунтов при CPM €7,54",
     "399 просмотров целевой страницы по €0,26",
     "Весь тест обошёлся в €104,75"
+   ],
+   "items_en": [
+    "13,885 impressions and 10,356 accounts reached at a €7.54 CPM",
+    "399 landing page views at €0.26 each",
+    "The whole test cost €104.75"
    ]
   },
   {
@@ -119,7 +147,8 @@
   },
   {
    "t": "h2",
-   "html": "Итоги продвижения профиля"
+   "html": "Итоги продвижения профиля",
+   "html_en": "Profile promotion results"
   },
   {
    "t": "ul",
@@ -128,6 +157,12 @@
     "52 новых подписчика по €1,99",
     "68 лайков и 17 сохранений",
     "Цена клика — €0,41"
+   ],
+   "items_en": [
+    "4,992 reach and 258 profile visits",
+    "52 new followers at €1.99 each",
+    "68 likes and 17 saves",
+    "Cost per click: €0.41"
    ]
   }
  ],

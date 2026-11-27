@@ -12,17 +12,20 @@
   [
    "до 200 ₽",
    "за заявку",
-   "per lead"
+   "per lead",
+   "up to 200 ₽"
   ],
   [
    "141 000 ₽",
    "договоров при бюджете 18 000 ₽",
-   "in contracts on an 18,000 ₽ budget"
+   "in contracts on an 18,000 ₽ budget",
+   "141,000 ₽"
   ],
   [
    "170 000 ₽",
    "чистой прибыли за июль–август",
-   "net profit in July–August"
+   "net profit in July–August",
+   "170,000 ₽"
   ],
   [
    "100",
@@ -33,27 +36,22 @@
  "blocks": [
   {
    "t": "p",
-   "html": "С 20 мая 2021 года я вела таргетированную рекламу медицинской клиники «Варикоза нет» в Казани. Ниша специфичная: с креативами приходилось хитрить, чтобы не попасть в бан, а слово «варикоз» в текстах и креативах лучше не использовать. За это время я настроила 2 эффективные постоянные кампании (и ещё 3 временные под акции и выезды)."
+   "html": "С 20 мая 2021 года я вела таргетированную рекламу медицинской клиники «Варикоза нет» в Казани. Ниша специфичная: с креативами приходилось хитрить, чтобы не попасть в бан, а слово «варикоз» в текстах и креативах лучше не использовать. За это время я настроила 2 эффективные постоянные кампании (и ещё 3 временные под акции и выезды).",
+   "html_en": "From May 20, 2021, I ran paid social ads for the Varikoza.Net medical clinic in Kazan. It’s a tricky niche: the creatives had to be clever to avoid bans, and the word “varicose” is best kept out of ad copy and visuals. In that time I set up 2 effective always-on campaigns (plus 3 temporary ones for promotions and trips)."
   },
   {
    "t": "p",
-   "html": "Трипваер: акция «первичный приём + УЗИ за 990 рублей»."
+   "html": "Трипваер: акция «первичный приём + УЗИ за 990 рублей».",
+   "html_en": "The tripwire: a “first appointment + ultrasound for 990 rubles” offer."
   },
   {
    "t": "ol",
    "start": 1,
    "items": [
     "Лидогенерация. Цена за лид не превышает 200 рублей, для клиники это отличный результат. Потенциальные посетители оставляют данные в форме, и администратор сразу им перезванивает. Каждый посетитель оставляет минимум 990 рублей, а при дальнейшем лечении покупает абонемент."
-   ]
-  },
-  {
-   "t": "shots",
-   "srcs": [
-    "https://sun9-24.userapi.com/impg/QF4dVZaTR6J6RXnhzNWT9e2WK8oUPEAi6ZIVcA/g6mPQ6vz0mo.jpg?size=1273x393&quality=96&sign=6bbe8abfe8347a8e9b66920096975492&type=album",
-    "https://sun9-23.userapi.com/impg/Flf_5svA7whn1sFYYKF_dK79iVWoyYo3bKScPA/rjfooR_keyg.jpg?size=1272x405&quality=96&sign=e59c793c17b30a489612ebfaca86e634&type=album"
    ],
-   "caps": [
-    "Трафик"
+   "items_en": [
+    "Lead generation. The cost per lead stays under 200 rubles, an excellent result for a clinic. Potential patients leave their details in a form and an administrator calls them right away. Each visitor spends at least 990 rubles and, with further treatment, buys a treatment package."
    ]
   },
   {
@@ -61,85 +59,129 @@
    "start": 2,
    "items": [
     "Трафик на сайт на Tilda с формой заявок стабильно приносит от 2 до 8 заявок в день. Администратор созванивается с каждым и записывает на процедуру. С учётом специфики и стоимости процедуры оформлено договоров на 141 тысячу рублей при бюджете 18 000 рублей за всё время."
+   ],
+   "items_en": [
+    "Traffic to the Tilda website with a request form brings in a steady 2 to 8 requests a day. The administrator calls each one and books them in. Given how specialized and expensive the procedure is, contracts worth 141,000 rubles were signed on a total budget of 18,000 rubles."
    ]
   },
   {
    "t": "h2",
-   "html": "Ещё один запрос клиента: передача заявок из Facebook в CRM"
+   "html": "Ещё один запрос клиента: передача заявок из Facebook в CRM",
+   "html_en": "Another request from the client: sending Facebook leads to the CRM"
   },
   {
    "t": "p",
-   "html": "Такой опыт был у меня впервые. На 2 пробные недели я подключила заявки к AmoCRM через Facebook Leads App, куда они приходили из любой формы. Дальше мы выбрали Bitrix24, и настроить его оказалось гораздо сложнее. В итоге я настроила передачу заявок через сами контактные формы. Теперь любой администратор может зайти в систему и вести путь клиента прямо в Битриксе, а раньше всё записывали вручную на бумажке, что было неудобно."
+   "html": "Такой опыт был у меня впервые. На 2 пробные недели я подключила заявки к AmoCRM через Facebook Leads App, куда они приходили из любой формы. Дальше мы выбрали Bitrix24, и настроить его оказалось гораздо сложнее. В итоге я настроила передачу заявок через сами контактные формы. Теперь любой администратор может зайти в систему и вести путь клиента прямо в Битриксе, а раньше всё записывали вручную на бумажке, что было неудобно.",
+   "html_en": "This was a first for me. For a 2-week trial I connected leads to AmoCRM through the Facebook Leads App, where requests came in from any form. Then we chose Bitrix24, which turned out to be much harder to set up. In the end I connected the leads through the contact forms themselves. Now any administrator can open the system and manage the client journey right in Bitrix, where before everything was written down by hand on paper, which was inconvenient."
   },
   {
    "t": "shots",
    "srcs": [
-    "https://img4.teletype.in/files/3e/64/3e6405af-c48a-4410-b476-b1a3b5f3bcb2.png"
+    "assets/cases/varikoza-target/01.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     1130,
+     638
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "h2",
-   "html": "Результаты"
+   "html": "Результаты",
+   "html_en": "Results"
   },
   {
    "t": "p",
-   "html": "За июль–август реклама принесла клинике в Казани <b>170 000 рублей</b> чистой прибыли."
+   "html": "За июль–август реклама принесла клинике в Казани <b>170 000 рублей</b> чистой прибыли.",
+   "html_en": "In July–August, the ads brought the Kazan clinic <b>170,000 rubles</b> in net profit."
   },
   {
    "t": "p",
-   "html": "Ежемесячный прирост от рекламы составил 100–120 первичных записей, это выгода от <b>99 000 рублей в месяц</b>."
+   "html": "Ежемесячный прирост от рекламы составил 100–120 первичных записей, это выгода от <b>99 000 рублей в месяц</b>.",
+   "html_en": "The ads added 100–120 first appointments a month, worth <b>99,000+ rubles a month</b>."
   },
   {
    "t": "p",
-   "html": "Эти данные я отслеживаю по таблице, которую делаю для каждого клиента."
+   "html": "Эти данные я отслеживаю по таблице, которую делаю для каждого клиента.",
+   "html_en": "I track these numbers in a spreadsheet that I set up for every client."
   },
   {
    "t": "p",
-   "html": "Выглядит она так (пример):"
+   "html": "Выглядит она так (пример):",
+   "html_en": "Here’s what it looks like (an example):"
   },
   {
    "t": "p",
-   "html": "Доступ к таблице есть у администраторов клиники: они каждый день заполняют её и вносят правки."
+   "html": "Доступ к таблице есть у администраторов клиники: они каждый день заполняют её и вносят правки.",
+   "html_en": "The clinic’s administrators have access to the spreadsheet: they fill it in and update it every day."
   },
   {
    "t": "shots",
    "srcs": [
-    "https://img3.teletype.in/files/e3/ed/e3ed207a-fc72-4e29-9f6f-8cd0d688ae32.png"
+    "assets/cases/varikoza-target/02.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     1366,
+     768
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "h2",
-   "html": "Таргетированная реклама для клиники «Варикоза нет» в Ростове-на-Дону"
+   "html": "Таргетированная реклама для клиники «Варикоза нет» в Ростове-на-Дону",
+   "html_en": "Paid social for the Varikoza.Net clinic in Rostov-on-Don"
   },
   {
    "t": "p",
-   "html": "В начале августа через директора казанской клиники на меня вышла такая же клиника в Ростове-на-Дону с запросом на рекламу на заявки."
+   "html": "В начале августа через директора казанской клиники на меня вышла такая же клиника в Ростове-на-Дону с запросом на рекламу на заявки.",
+   "html_en": "In early August, a sister clinic in Rostov-on-Don reached out to me through the Kazan clinic’s director and asked for ads that bring in requests."
   },
   {
    "t": "p",
-   "html": "Меньше чем за 2 недели мы получили 100 кликов в день (в 4 раза больше прогноза Facebook) и поток заявок на сайт клиники."
+   "html": "Меньше чем за 2 недели мы получили 100 кликов в день (в 4 раза больше прогноза Facebook) и поток заявок на сайт клиники.",
+   "html_en": "In under 2 weeks we got 100 clicks a day (4 times more than Facebook predicted) and a stream of requests to the clinic’s website."
   },
   {
    "t": "shots",
    "srcs": [
-    "https://img4.teletype.in/files/34/de/34dea2ac-0987-427a-befc-92fcc6762001.png"
+    "assets/cases/varikoza-target/03.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     1024,
+     576
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "p",
-   "html": "Также мы подключили рекламу на лидогенерацию: за первые 10 дней теста она дала 21 заявку (в среднем 2 в день). Дальше я продолжила оптимизировать кампании и тестировать креативы и форматы, чтобы получать больше заявок за меньшие деньги."
+   "html": "Также мы подключили рекламу на лидогенерацию: за первые 10 дней теста она дала 21 заявку (в среднем 2 в день). Дальше я продолжила оптимизировать кампании и тестировать креативы и форматы, чтобы получать больше заявок за меньшие деньги.",
+   "html_en": "We also launched lead-generation ads: in the first 10 days of testing they brought 21 requests (about 2 a day). After that I kept optimizing the campaigns and testing creatives and formats to get more requests for less money."
   },
   {
    "t": "shots",
    "srcs": [
-    "https://img3.teletype.in/files/a3/90/a390dd76-3c5b-4fdd-b345-32ab124d58ad.png"
+    "assets/cases/varikoza-target/04.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     1366,
+     768
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   }
  ],
  "filter": "Варикоза.Нет",
- "human": true
+ "human": true,
+ "filter_en": "Varikoza.Net"
 }

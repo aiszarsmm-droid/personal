@@ -11,12 +11,14 @@
   [
    "700 000+",
    "просмотров в TikTok",
-   "TikTok views"
+   "TikTok views",
+   "700,000+"
   ],
   [
    "60 000+",
    "лайков в TikTok",
-   "TikTok likes"
+   "TikTok likes",
+   "60,000+"
   ],
   [
    "1 ₽",
@@ -26,25 +28,30 @@
   [
    "до 1 000 ₽",
    "рекламный бюджет в месяц",
-   "monthly ad budget"
+   "monthly ad budget",
+   "up to 1,000 ₽"
   ]
  ],
  "blocks": [
   {
    "t": "p",
-   "html": "В Казани общепит, а тем более ниша с шаурмой, — очень перегретая сфера. В начале сентября 2020 года ко мне обратилось фастфуд-кафе UPITEAT с просьбой вести социальные сети в качестве SMM-специалиста. Это маленькое кафе с собственной кухней, владельцы (муж и жена) работают в нём сами. У них не было времени на ведение Instagram и других социальных сетей."
+   "html": "В Казани общепит, а тем более ниша с шаурмой, — очень перегретая сфера. В начале сентября 2020 года ко мне обратилось фастфуд-кафе UPITEAT с просьбой вести социальные сети в качестве SMM-специалиста. Это маленькое кафе с собственной кухней, владельцы (муж и жена) работают в нём сами. У них не было времени на ведение Instagram и других социальных сетей.",
+   "html_en": "In Kazan, food service is a crowded market, and shawarma is one of its most crowded niches. In early September 2020, the fast-food café UPITEAT asked me to run their social media as an SMM specialist. It’s a small café with its own kitchen, run by the owners themselves, a husband and wife. They had no time for Instagram or any other social network."
   },
   {
    "t": "p",
-   "html": "Они уже отличались от похожих заведений: уникальная рецептура шаурмы, собственное производство закусок, много места для посиделок, вегетарианское меню. Их целью было привлечение новых клиентов и создание репутации. Но, как у любого малого бизнеса, была большая проблема: не хватало знаний о грамотном продвижении в соцсетях при минимальном бюджете."
+   "html": "Они уже отличались от похожих заведений: уникальная рецептура шаурмы, собственное производство закусок, много места для посиделок, вегетарианское меню. Их целью было привлечение новых клиентов и создание репутации. Но, как у любого малого бизнеса, была большая проблема: не хватало знаний о грамотном продвижении в соцсетях при минимальном бюджете.",
+   "html_en": "They already stood out from similar places: a unique shawarma recipe, snacks made in-house, plenty of seating and a vegetarian menu. Their goal was to win new customers and build a reputation. But like most small businesses, they had one big problem: they didn’t know how to promote themselves on social media with almost no budget."
   },
   {
    "t": "p",
-   "html": "Привлечь новых клиентов без регулярных больших вложений сложно, поэтому я выбрала такую тактику: на имеющийся небольшой бюджет привлекать новых подписчиков, постепенно «прогревать» их контентом и превращать в клиентов, а затем в постоянных клиентов с помощью системы лояльности и живого общения."
+   "html": "Привлечь новых клиентов без регулярных больших вложений сложно, поэтому я выбрала такую тактику: на имеющийся небольшой бюджет привлекать новых подписчиков, постепенно «прогревать» их контентом и превращать в клиентов, а затем в постоянных клиентов с помощью системы лояльности и живого общения.",
+   "html_en": "Winning new customers without regular big spending is hard, so I chose this approach: use the small budget to attract new followers, gradually warm them up with content, turn them into customers, and then into regulars through a loyalty program and real conversations."
   },
   {
    "t": "p",
-   "html": "Что было на тот момент:"
+   "html": "Что было на тот момент:",
+   "html_en": "Where things stood at the start:"
   },
   {
    "t": "ul",
@@ -54,11 +61,19 @@
     "Посты не охватывали ЦА и не привлекали аудиторию",
     "Кафе открывалось в разное время, а информация не выкладывалась ежедневно, поэтому клиенты не знали, во сколько приходить, и не возвращались",
     "Аудиторию привлекали только акциями и конкурсами"
+   ],
+   "items_en": [
+    "A handful of regulars (up to 10)",
+    "Low engagement with Stories",
+    "Posts didn’t reach the target audience or attract new people",
+    "The café opened at different times and didn’t post daily updates, so customers didn’t know when to come and didn’t come back",
+    "New people came only through promotions and giveaways"
    ]
   },
   {
    "t": "h2",
-   "html": "Я начала активную работу над профилем. <em>Что входило в мои обязанности?</em>"
+   "html": "Я начала активную работу над профилем. <em>Что входило в мои обязанности?</em>",
+   "html_en": "I got to work on the profile. <em>What I was responsible for:</em>"
   },
   {
    "t": "ul",
@@ -74,28 +89,59 @@
     "Общение с клиентами в социальных сетях",
     "Съёмка и монтаж видео для TikTok",
     "Поиск потенциальных клиентов в соцсетях (ручные лайки, подписки, комментарии)"
+   ],
+   "items_en": [
+    "A content plan: at least 2–3 posts a week and 5 Stories a day",
+    "A promotion strategy built around the resources we had",
+    "Shooting content for posts and Stories",
+    "A profile bio with the most compelling offer",
+    "Launching paid social ads",
+    "New promotions and special offers",
+    "Designing business cards",
+    "Building and launching a website",
+    "Talking to customers on social media",
+    "Shooting and editing TikTok videos",
+    "Finding potential customers on social media (manual likes, follows and comments)"
    ]
   },
   {
    "t": "h2",
-   "html": "Что изменилось?"
+   "html": "Что изменилось?",
+   "html_en": "What changed"
   },
   {
    "t": "ol",
    "start": 1,
    "items": [
     "Шапка профиля. Появилось чётко выраженное УТП и наши преимущества."
+   ],
+   "items_en": [
+    "The profile bio. It now has a clear offer and lists our strengths."
    ]
   },
   {
    "t": "shots",
    "srcs": [
-    "https://teletype.in/files/b1/04/b10419c7-f7e7-4928-93cb-3bba6f0b0d56.png",
-    "https://teletype.in/files/e3/b1/e3b1dc12-cdd1-4b30-9650-dea46d56c17a.png"
+    "assets/cases/upiteat/01.jpg",
+    "assets/cases/upiteat/02.jpg"
+   ],
+   "sizes": [
+    [
+     358,
+     710
+    ],
+    [
+     418,
+     782
+    ]
    ],
    "caps": [
     "Было",
     "Стало"
+   ],
+   "caps_en": [
+    "Before",
+    "After"
    ]
   },
   {
@@ -103,6 +149,9 @@
    "start": 2,
    "items": [
     "Выросло количество подписчиков: 589 «мёртвых душ» я почистила до 500, и пришли 300 живых подписчиков."
+   ],
+   "items_en": [
+    "More followers: I cleaned out 589 “dead” accounts down to 500, and 300 real followers came in."
    ]
   },
   {
@@ -110,21 +159,38 @@
    "start": 3,
    "items": [
     "Улучшилось качество постов и контента: посты-диалоги с аудиторией, видеоформат, информация под каждым постом и хештеги."
+   ],
+   "items_en": [
+    "Better posts and content: posts that start a conversation, video posts, useful info under every post, and hashtags."
    ]
   },
   {
    "t": "shots",
    "srcs": [
-    "https://teletype.in/files/80/31/80316227-026f-423f-94c1-e1ec5e90de24.png",
-    "https://teletype.in/files/e3/b2/e3b27c65-bec7-4951-b429-efbafde90a50.png"
+    "assets/cases/upiteat/03.jpg",
+    "assets/cases/upiteat/04.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     410,
+     773
+    ],
+    [
+     421,
+     840
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "ol",
    "start": 4,
    "items": [
     "Выросло взаимодействие с контентом."
+   ],
+   "items_en": [
+    "More engagement with the content."
    ]
   },
   {
@@ -132,6 +198,9 @@
    "start": 5,
    "items": [
     "Постоянный приток новых и рост постоянных клиентов, повторные визиты выросли за счёт работы с возражениями."
+   ],
+   "items_en": [
+    "A steady flow of new customers and more regulars; repeat visits grew because we answered objections."
    ]
   },
   {
@@ -139,91 +208,136 @@
    "start": 6,
    "items": [
     "Создание и развитие аккаунта в TikTok."
+   ],
+   "items_en": [
+    "Launched and grew a TikTok account."
    ]
   },
   {
    "t": "shots",
    "srcs": [
-    "https://sun9-11.userapi.com/impg/4PWyjXFD_BqlB-Aa18FCTroEiKXk1DG48GqWkA/qeXy16IeZyE.jpg?size=499x1080&quality=96&sign=459683970f96f8cfdef9314b468335f5&type=album",
-    "https://sun9-18.userapi.com/impg/ZzseLdE99cLHQPVVQRzXKQ1oi_CLZPYc1LYIjg/wFHgF7b8_uo.jpg?size=499x1080&quality=96&sign=6dc7a779147574fa1a6f6c3521f82b8f&type=album"
+    "assets/cases/upiteat/05.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     421,
+     775
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "ol",
    "start": 7,
    "items": [
     "Создание сайта для удобного просмотра меню."
+   ],
+   "items_en": [
+    "Built a website where it’s easy to browse the menu."
    ]
   },
   {
    "t": "h2",
-   "html": "Лучшие результаты (при рекламном бюджете максимум 1 000 рублей в месяц)"
+   "html": "Лучшие результаты (при рекламном бюджете максимум 1 000 рублей в месяц)",
+   "html_en": "Best results (on an ad budget of no more than 1,000 rubles a month)"
   },
   {
    "t": "ol",
    "start": 1,
    "items": [
     "Аккаунт в TikTok набрал более <b>60 тысяч лайков</b> и <b>700 000+ просмотров</b> (и цифры продолжают расти)."
+   ],
+   "items_en": [
+    "The TikTok account got more than <b>60,000 likes</b> and <b>700,000+ views</b> (and the numbers keep growing)."
    ]
   },
   {
    "t": "shots",
    "srcs": [
-    "https://teletype.in/files/b4/ec/b4eca604-283b-4a59-b12d-adf1ff6b7274.png"
+    "assets/cases/upiteat/06.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     415,
+     787
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "ol",
    "start": 2,
    "items": [
     "В среднем <b>не менее 5 взаимодействий в день</b> с историями: «Как доехать», переход в профиль, в директ или на сайт. Пример с переходом в профиль:"
+   ],
+   "items_en": [
+    "On average, <b>at least 5 Story interactions a day</b>: directions, profile visits, DMs or website taps. Here’s an example of profile visits:"
    ]
   },
   {
    "t": "shots",
    "srcs": [
-    "https://teletype.in/files/e6/1a/e61ab782-c377-4015-9dfe-64806aa78027.png"
+    "assets/cases/upiteat/07.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     415,
+     763
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "ol",
    "start": 3,
    "items": [
     "<b>1 рубль за клик</b> по таргетированной рекламе при бюджете до 500 рублей."
+   ],
+   "items_en": [
+    "<b>1 ruble per click</b> on paid social ads with a budget of up to 500 rubles."
    ]
   },
   {
    "t": "shots",
    "srcs": [
-    "https://teletype.in/files/9f/d5/9fd579ae-e17d-497e-851d-ce5df99590b7.png"
+    "assets/cases/upiteat/08.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     516,
+     793
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "ol",
    "start": 4,
    "items": [
     "Еженедельный рост статистики."
+   ],
+   "items_en": [
+    "Weekly growth across the stats."
    ]
-  },
-  {
-   "t": "video",
-   "url": "https://vimeo.com/582574248",
-   "cap": ""
   },
   {
    "t": "ol",
    "start": 5,
    "items": [
     "Появился <b>сайт</b> с УТП кафе, оформленным меню и формой заявки. Всё делала сама."
+   ],
+   "items_en": [
+    "A <b>website</b> with the café’s offer, a designed menu and an order form. I built all of it myself."
    ]
   },
   {
    "t": "p",
-   "html": "<a href=\"http://upiteat.tilda.ws/\">upiteat.tilda.ws</a>"
+   "html": "<a href=\"http://upiteat.tilda.ws/\">upiteat.tilda.ws</a>",
+   "html_en": "<a href=\"http://upiteat.tilda.ws/\">upiteat.tilda.ws</a>"
   }
  ],
  "filter": "UPITEAT",

@@ -12,7 +12,8 @@
   [
    "3,6 млн ₽",
    "продажи абонементов за июль (было 2 млн)",
-   "July package sales (up from 2M)"
+   "July package sales (up from 2M)",
+   "3.6M ₽"
   ],
   [
    "+100–120",
@@ -33,15 +34,18 @@
  "blocks": [
   {
    "t": "p",
-   "html": "Привет всем, кто читает этот кейс! Когда мне позвонили и предложили поработать с этим проектом как SMM-специалисту, я сначала засомневалась: а стоит ли? Мне казалось, что медицинскую сферу очень сложно продвигать и в ней сложно с контентом, и я боялась, что не будет результатов."
+   "html": "Привет всем, кто читает этот кейс! Когда мне позвонили и предложили поработать с этим проектом как SMM-специалисту, я сначала засомневалась: а стоит ли? Мне казалось, что медицинскую сферу очень сложно продвигать и в ней сложно с контентом, и я боялась, что не будет результатов.",
+   "html_en": "Hi to everyone reading this case! When I got a call offering me this project as an SMM specialist, at first I hesitated: was it worth it? Medicine seemed very hard to promote and hard to make content for, and I was afraid there would be no results."
   },
   {
    "t": "p",
-   "html": "Директору нужен был «специалист по маркетингу всё включено», поэтому задачи у меня были самые разные, по всему маркетингу."
+   "html": "Директору нужен был «специалист по маркетингу всё включено», поэтому задачи у меня были самые разные, по всему маркетингу.",
+   "html_en": "The director needed an “all-inclusive marketing specialist”, so my tasks covered every part of marketing."
   },
   {
    "t": "h3",
-   "html": "Запросы клиента:"
+   "html": "Запросы клиента:",
+   "html_en": "What the client asked for:"
   },
   {
    "t": "ol",
@@ -60,141 +64,249 @@
     "Работа с сайтами",
     "Работа с сайтами-отзовиками",
     "И другие маркетинговые задачи"
+   ],
+   "items_en": [
+    "Redesign the profile bio and Highlights and fill them with up-to-date information",
+    "Create attractive visuals",
+    "Publish and run Stories and posts",
+    "Write briefs for TV commercials",
+    "Free (organic) promotion",
+    "Bring in leads through paid social ads",
+    "Publish videos on TikTok",
+    "Work with contractors",
+    "Photo and video shoots at the clinic",
+    "Promotion through bloggers",
+    "Work on the websites",
+    "Work on review sites",
+    "And other marketing tasks"
    ]
   },
   {
    "t": "p",
-   "html": "<em>Таргетированную рекламу я описала в отдельном кейсе, а здесь рассказываю о продвижении и оформлении профиля в Instagram.</em>"
+   "html": "<em>Таргетированную рекламу я описала в отдельном кейсе, а здесь рассказываю о продвижении и оформлении профиля в Instagram.</em>",
+   "html_en": "<em>I describe the paid social ads in a separate case. Here I focus on growing and redesigning the Instagram profile.</em>"
   },
   {
    "t": "h3",
-   "html": "Шапка профиля"
+   "html": "Шапка профиля",
+   "html_en": "Profile bio"
+  },
+  {
+   "t": "p",
+   "html": "Для начала я взялась за шапку профиля. Вот как пусто она выглядела в самом начале моей работы.",
+   "html_en": "I started with the bio. Here’s how empty it looked when I began."
+  },
+  {
+   "t": "p",
+   "html": "Так шапка стала выглядеть после: указаны боль клиентов, наше УТП и основные плюсы, а также есть указание на сайт и ссылка на него.",
+   "html_en": "And here’s the bio afterwards: it names the clients’ pain points, our offer and key benefits, and points to the website with a link."
+  },
+  {
+   "t": "h3",
+   "html": "Актуальные",
+   "html_en": "Highlights"
   },
   {
    "t": "shots",
    "srcs": [
-    "https://sun9-75.userapi.com/impg/CtJZM_Nr6D80i4BtulbUJorA3rNW5HjwYgVKoA/7l0n-YlsqzU.jpg?size=499x439&quality=96&sign=813b422903fab6dc592814f5907bdcad&type=album",
-    "https://sun9-11.userapi.com/impg/ECO0MZ7jU-zDPhpbT-Pen6JFDpCgtHOBcfhxdQ/9lqjxGO5xrY.jpg?size=828x927&quality=96&sign=ef6392bb4fc312ccac46e9f1e34514da&type=album"
+    "assets/cases/varikoza/01.jpg"
    ],
-   "caps": [
-    "Для начала я взялась за шапку профиля. Вот как пусто она выглядела в самом начале моей работы.",
-    "Так шапка стала выглядеть после: указаны боль клиентов, наше УТП и основные плюсы, а также есть указание на сайт и ссылка на него."
-   ]
-  },
-  {
-   "t": "h3",
-   "html": "Актуальные"
-  },
-  {
-   "t": "shots",
-   "srcs": [
-    "https://sun9-8.userapi.com/impg/DntvMnv4U_u5hYwcW1E0EtOAOy6bvC1voTAADQ/ZDZ8RnNV72s.jpg?size=499x190&quality=96&sign=4341f3a23b3bb33abf11376cd274b65b&type=album",
-    "https://sun9-63.userapi.com/impg/o4nNQaA7r2aMxvmO5cjaohnrmUQr5Q97ARh4IA/G6YNquD4WTM.jpg?size=828x229&quality=96&sign=6a13f39cf7f5447b9d15e7bf667037da&type=album"
+   "sizes": [
+    [
+     887,
+     608
+    ]
    ],
    "caps": [
     "Актуальные были оформлены как попало, информация в них давно не обновлялась (год-полтора), навигация была неудобной.",
     "Я оформила иконки под медицинскую тематику и стиль аккаунта, а также наполнила актуальные свежей информацией, чтобы клиент мог с лёгкостью найти всё нужное о клинике."
+   ],
+   "caps_en": [
+    "The Highlights were put together at random, hadn’t been updated in a year and a half, and were hard to navigate.",
+    "I designed medical-themed icons in the account’s style and filled the Highlights with fresh information, so a client can easily find everything about the clinic."
    ]
   },
   {
    "t": "h3",
-   "html": "Визуал"
+   "html": "Визуал",
+   "html_en": "Visuals"
   },
   {
    "t": "shots",
    "srcs": [
-    "https://sun9-14.userapi.com/impg/OichLrFtayvLK1Fxcmko66Q4vCIxXuQ-eKvfpw/ZOr2J-TMPzI.jpg?size=499x1080&quality=96&sign=d3079c423389afd45cf2d6f2eec1803a&type=album",
-    "https://sun9-63.userapi.com/impg/XXpM32pyfJnbEzhiDrlZn6JVHH-1ZDEbo0lREg/ZJgLzecbcBU.jpg?size=499x1080&quality=96&sign=5aee7c9fd783530c8bcf6b7f3421aed2&type=album"
+    "assets/cases/varikoza/02.jpg",
+    "assets/cases/varikoza/03.jpg"
+   ],
+   "sizes": [
+    [
+     435,
+     680
+    ],
+    [
+     465,
+     817
+    ]
    ],
    "caps": [
     "Визуал клиента до: стоковые фотографии, нет единой палитры цветов, разные шрифты, устаревший дизайн, нет видеоконтента.",
     "Составлены единая палитра и шаблоны для визуала, в ленте преобладают фотографии врачей клиники, используется единый шрифт, появились Reels и видеоконтент. Профиль приобрёл аккуратный и продающий вид, через визуал передаются направленность и жизнь клиники."
+   ],
+   "caps_en": [
+    "The client’s visuals before: stock photos, no consistent color palette, mixed fonts, an outdated design and no video.",
+    "A consistent palette and templates, a feed built mostly on photos of the clinic’s own doctors, one font, plus Reels and video. The profile now looks tidy and sells, and the visuals show what the clinic does and what life there is like."
    ]
   },
   {
    "t": "h3",
-   "html": "Сторисы"
+   "html": "Сторисы",
+   "html_en": "Stories"
   },
   {
    "t": "p",
-   "html": "До меня сторис выкладывались раз в несколько месяцев и говорили только о скидках."
+   "html": "До меня сторис выкладывались раз в несколько месяцев и говорили только о скидках.",
+   "html_en": "Before me, Stories went up once every few months and only talked about discounts."
   },
   {
    "t": "p",
-   "html": "Я составила контент-план для Stories так, чтобы они отвечали потребностям клиентов: польза (лёгким языком), контент от клиентов, жизнь клиники, личный бренд врачей, результаты лечения, выгода и акции, подводки к продажам."
+   "html": "Я составила контент-план для Stories так, чтобы они отвечали потребностям клиентов: польза (лёгким языком), контент от клиентов, жизнь клиники, личный бренд врачей, результаты лечения, выгода и акции, подводки к продажам.",
+   "html_en": "I built a Stories content plan around what clients need: useful tips in plain language, content from clients, clinic life, the doctors’ personal brands, treatment results, offers and promotions, and lead-ins to sales."
   },
   {
    "t": "shots",
    "srcs": [
-    "https://sun9-34.userapi.com/impg/9nn0vSp7XnfOfyBeb-x1ryqHrgzp-jCkZMp8ng/oTRtBltZsY8.jpg?size=499x1080&quality=96&sign=0c0179b81f4c4bafc7c2824005a46b6f&type=album",
-    "https://sun9-61.userapi.com/impg/2ZBUJCHsKvf1P9SDfWbl9_dg6mSB3-DJ188IJA/HrqACuqjmbI.jpg?size=499x1080&quality=96&sign=917b6cfcd5a3c4e3c66709f4a06df863&type=album",
-    "https://sun9-59.userapi.com/impg/A6Ctu0v5E6KOX6AqZczPVhc-mLLMQsycvghkGA/YMDZH647tk8.jpg?size=499x1080&quality=96&sign=c4764714640b648690ace6320a5c062b&type=album"
+    "assets/cases/varikoza/04.jpg",
+    "assets/cases/varikoza/05.jpg",
+    "assets/cases/varikoza/06.jpg"
+   ],
+   "sizes": [
+    [
+     565,
+     840
+    ],
+    [
+     536,
+     835
+    ],
+    [
+     620,
+     747
+    ]
    ],
    "caps": [
     "Контент, который закрывает возражения клиентов и показывает работу специалистов.",
     "Опросы и общение с аудиторией с подводкой к посещению флеболога.",
     "Полезный контент от лица врача клиники и реальные примеры работ."
+   ],
+   "caps_en": [
+    "Content that answers clients’ objections and shows the specialists at work.",
+    "Polls and conversations with the audience that lead to a visit to the phlebologist.",
+    "Useful content from the clinic’s doctor and real examples of their work."
    ]
   },
   {
    "t": "h3",
-   "html": "Посты"
+   "html": "Посты",
+   "html_en": "Posts"
   },
   {
    "t": "p",
-   "html": "До меня посты в ленту изредка писал администратор клиники, а часть постов копировалась из профилей других клиник."
+   "html": "До меня посты в ленту изредка писал администратор клиники, а часть постов копировалась из профилей других клиник.",
+   "html_en": "Before me, the clinic’s administrator wrote feed posts now and then, and some posts were copied from other clinics’ profiles."
   },
   {
    "t": "shots",
    "srcs": [
-    "https://sun9-59.userapi.com/impg/KVJnMrOmMaw7w-YgVWJboIntHHvydSHm_VToaw/WjOoDbAy8-Y.jpg?size=499x1080&quality=96&sign=1e74edcdc2076430e6802e56d6ddffb0&type=album"
+    "assets/cases/varikoza/07.jpg"
+   ],
+   "sizes": [
+    [
+     499,
+     1080
+    ]
    ],
    "caps": [
     "Пост не продаёт: сухая информация."
+   ],
+   "caps_en": [
+    "This post doesn’t sell: it’s just dry information."
    ]
   },
   {
    "t": "p",
-   "html": "Я составила контент-план для постов по рубрикам: польза, личный бренд, закрытие возражений и информационные. Каждый пост ведёт к одной цели, продаже, через экспертность, доверие и выгодные предложения. Я убрала из постов сложные термины и рассказываю о варикозе «простыми словами»."
+   "html": "Я составила контент-план для постов по рубрикам: польза, личный бренд, закрытие возражений и информационные. Каждый пост ведёт к одной цели, продаже, через экспертность, доверие и выгодные предложения. Я убрала из постов сложные термины и рассказываю о варикозе «простыми словами».",
+   "html_en": "I built a post content plan with sections: useful tips, personal brand, answering objections and information. Every post leads to one goal, a sale, through expertise, trust and good offers. I removed complex terms and talk about varicose veins “in plain words”."
   },
   {
    "t": "shots",
    "srcs": [
-    "https://sun9-26.userapi.com/impg/IFiJtDJwA8Hi0zP5h7vwKXcIsQe0yYsJ1WKeGw/e-0pgcGkmxw.jpg?size=499x1080&quality=96&sign=b537c7834db9f969d9925b43cc261a60&type=album"
+    "assets/cases/varikoza/08.jpg"
+   ],
+   "sizes": [
+    [
+     499,
+     1080
+    ]
    ],
    "caps": [
     "Пример поста, который пишется сейчас: через боль аудитории (женщины 30–40+), с реальным примером пациента и триггером к записи."
+   ],
+   "caps_en": [
+    "An example of a post written now: it speaks to the audience’s pain (women aged 30–40+), shows a real patient and ends with a reason to book."
    ]
   },
   {
    "t": "h3",
-   "html": "Статистика"
+   "html": "Статистика",
+   "html_en": "Stats"
   },
   {
    "t": "p",
-   "html": "За время моей работы выросла и статистика профиля. Прилагаю скриншоты, на которых видны цифры."
+   "html": "За время моей работы выросла и статистика профиля. Прилагаю скриншоты, на которых видны цифры.",
+   "html_en": "The profile stats grew over the time I worked on it. Here are the screenshots with the numbers."
   },
   {
    "t": "shots",
    "srcs": [
-    "https://sun9-69.userapi.com/impg/_CpnlCJczLKrlcWhqtnOCnv7JHJPSYlqnsVFQw/5h5s_uK2WNU.jpg?size=499x1080&quality=96&sign=042a812cc5eafc28139cafe04e1aa2e0&type=album",
-    "https://sun9-45.userapi.com/impg/9VxccnIuEVGbQs_rYi2fFrYlGKdArQ6DHHXtEg/dThKP_zmX_I.jpg?size=499x1080&quality=96&sign=2a8dbc14b9f39686c2c58dfa67fecbdc&type=album",
-    "https://sun9-71.userapi.com/impg/aFjv7PgviGKDJcjIgxthSK2dgAA3sQuvAVXhUw/vWZJ1OsKksg.jpg?size=499x1080&quality=96&sign=9f621af7bc1ea010fabe4207b413b67d&type=album",
-    "https://sun9-44.userapi.com/impg/M9F6KAN1nMR8NXHseIU9JsL5rhZV9c7PMFB_bg/2Tu59rjGHLM.jpg?size=499x1080&quality=96&sign=6076fae20d5fa3962f86d86b2be13018&type=album"
+    "assets/cases/varikoza/09.jpg",
+    "assets/cases/varikoza/10.jpg",
+    "assets/cases/varikoza/11.jpg",
+    "assets/cases/varikoza/12.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     499,
+     1080
+    ],
+    [
+     499,
+     1080
+    ],
+    [
+     499,
+     1080
+    ],
+    [
+     499,
+     1080
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "h3",
-   "html": "Работа с сайтом"
+   "html": "Работа с сайтом",
+   "html_en": "Website work"
   },
   {
    "t": "p",
-   "html": "Так как клиент — медицинская клиника, помимо соцсетей я обновляла и актуализировала информацию на сайтах. Раньше я не работала с CMS «Архитектор», но быстро в ней разобралась."
+   "html": "Так как клиент — медицинская клиника, помимо соцсетей я обновляла и актуализировала информацию на сайтах. Раньше я не работала с CMS «Архитектор», но быстро в ней разобралась.",
+   "html_en": "Because the client is a medical clinic, besides social media I also updated the information on its websites. I hadn’t used the “Arkhitektor” CMS before, but I figured it out quickly."
   },
   {
    "t": "p",
-   "html": "<em>Что входило в работу с сайтами:</em>"
+   "html": "<em>Что входило в работу с сайтами:</em>",
+   "html_en": "<em>What the website work included:</em>"
   },
   {
    "t": "ol",
@@ -203,47 +315,71 @@
     "Обновление, добавление и удаление информации в CMS «Архитектор»: баннеры, новости, актуальные акции и цены.",
     "Редактирование информации на конструкторе Tilda, просмотр и отслеживание заявок.",
     "Работа с отзывами и оценками клиники на 2ГИС, Яндексе, Google и prodoctorov.ru. Ни один отзыв не остался незамеченным, а по отрицательным информация сразу передавалась администраторам."
+   ],
+   "items_en": [
+    "Adding, updating and removing content in the “Arkhitektor” CMS: banners, news, current offers and prices.",
+    "Editing content on Tilda and tracking incoming requests.",
+    "Handling reviews and ratings on 2GIS, Yandex, Google and prodoctorov.ru. No review went unanswered, and negative ones were passed straight to the administrators."
    ]
   },
   {
    "t": "h3",
-   "html": "Реклама через телевидение"
+   "html": "Реклама через телевидение",
+   "html_en": "TV advertising"
   },
   {
    "t": "p",
-   "html": "Мы активно сотрудничали с ведущими телеканалами (НТВ, «Россия») и занимали сетку вещания, а я писала ТЗ для каждого ролика: 3 новых ролика в месяц под акции. Средняя конверсия из посетителей в покупатели составила 11% (люди, которые пришли на приём по акции за 990 рублей и купили абонемент). Для ролика длиной 15 секунд это хороший показатель."
+   "html": "Мы активно сотрудничали с ведущими телеканалами (НТВ, «Россия») и занимали сетку вещания, а я писала ТЗ для каждого ролика: 3 новых ролика в месяц под акции. Средняя конверсия из посетителей в покупатели составила 11% (люди, которые пришли на приём по акции за 990 рублей и купили абонемент). Для ролика длиной 15 секунд это хороший показатель.",
+   "html_en": "We worked closely with leading TV channels (NTV, Rossiya) and had regular airtime, and I wrote the brief for every commercial: 3 new spots a month for promotions. Average conversion from visitors to buyers was 11% (people who came for the 990-ruble promo appointment and then bought a treatment package). That’s a good result for a 15-second spot."
   },
   {
    "t": "p",
-   "html": "В ТЗ я раскрывала акцию и затрагивала боли клиента. Пример могу прислать по запросу."
+   "html": "В ТЗ я раскрывала акцию и затрагивала боли клиента. Пример могу прислать по запросу.",
+   "html_en": "In the briefs I explained the offer and spoke to the clients’ pain points. I can share an example on request."
   },
   {
    "t": "p",
-   "html": "Пример сценария и выпуска на телевидении (утренняя программа НТВ):"
+   "html": "Пример сценария и выпуска на телевидении (утренняя программа НТВ):",
+   "html_en": "An example script and TV broadcast (NTV morning show):"
   },
   {
    "t": "p",
-   "html": "<a href=\"https://disk.yandex.ru/d/ybhfrq3IZUyUGg\">https://disk.yandex.ru/d/ybhfrq3IZUyUGg</a>"
+   "html": "<a href=\"https://disk.yandex.ru/d/ybhfrq3IZUyUGg\">https://disk.yandex.ru/d/ybhfrq3IZUyUGg</a>",
+   "html_en": "<a href=\"https://disk.yandex.ru/d/ybhfrq3IZUyUGg\">https://disk.yandex.ru/d/ybhfrq3IZUyUGg</a>"
   },
   {
    "t": "h3",
-   "html": "TikTok"
+   "html": "TikTok",
+   "html_en": "TikTok"
   },
   {
    "t": "p",
-   "html": "Также я выложила в TikTok несколько экспертных и продающих видео, и это помогло набрать много подписчиков и лайков. Я тестировала разные форматы, звуки и триггеры и следила за тем, что залетает, а что нет."
+   "html": "Также я выложила в TikTok несколько экспертных и продающих видео, и это помогло набрать много подписчиков и лайков. Я тестировала разные форматы, звуки и триггеры и следила за тем, что залетает, а что нет.",
+   "html_en": "I also posted several expert and sales videos on TikTok, which brought a lot of followers and likes. I tested different formats, sounds and hooks and tracked what took off and what didn’t."
   },
   {
    "t": "shots",
    "srcs": [
-    "https://sun9-64.userapi.com/impg/HmQ1jshd30_qPerxOuEVRh2lSJ34le3FmX5jmQ/AGDfebeyu0I.jpg?size=499x1080&quality=96&sign=69cc2ce730faaf6c86ae5091ffdce28f&type=album",
-    "https://sun9-88.userapi.com/impg/0iCtmQzZQgjZChjge_h3wX5ulO67xy0T2SSCIw/B3n6vd9O5rU.jpg?size=499x1080&quality=96&sign=aae1e6b581f93ae44bc4d625303a9730&type=album"
+    "assets/cases/varikoza/13.jpg",
+    "assets/cases/varikoza/14.jpg"
    ],
-   "caps": []
+   "sizes": [
+    [
+     499,
+     1080
+    ],
+    [
+     499,
+     1080
+    ]
+   ],
+   "caps": [],
+   "caps_en": []
   },
   {
    "t": "h2",
-   "html": "Результаты"
+   "html": "Результаты",
+   "html_en": "Results"
   },
   {
    "t": "ol",
@@ -255,13 +391,23 @@
     "Начали поступать еженедельные запросы и записи в директ клиники.",
     "Появилась лояльная аудитория, которая отмечает клинику в Stories и выкладывает сторис с приёмов.",
     "Почти у каждого врача появился личный аккаунт, который я отмечаю в постах и историях."
+   ],
+   "items_en": [
+    "In July, the clinic’s revenue (from treatment packages) grew from 2 million to 3,632,655 rubles by the end of the month. The number of appointments (519) beat every other branch of the chain in the Volga region, and 22% of visitors paid.",
+    "Daily engagement with Stories and steady growth in followers and likes.",
+    "First appointments grew by 100–120 a month (about 100,000 rubles monthly).",
+    "Weekly requests and bookings started coming in through the clinic’s DMs.",
+    "A loyal audience appeared: people tag the clinic in their Stories and post Stories from their appointments.",
+    "Almost every doctor now has a personal account, which I tag in posts and Stories."
    ]
   },
   {
    "t": "p",
-   "html": "Этих результатов я добилась благодаря полноценному ведению интернет-маркетинга клиники, поэтому могу ручаться за результат и рост прибыли."
+   "html": "Этих результатов я добилась благодаря полноценному ведению интернет-маркетинга клиники, поэтому могу ручаться за результат и рост прибыли.",
+   "html_en": "I achieved these results by running the clinic’s online marketing end to end, so I can stand behind the results and the revenue growth."
   }
  ],
  "filter": "Варикоза.Нет",
- "human": true
+ "human": true,
+ "filter_en": "Varikoza.Net"
 }

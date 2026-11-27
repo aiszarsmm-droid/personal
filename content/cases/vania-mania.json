@@ -12,17 +12,20 @@
   [
    "1 020 000+",
    "подписчиков на YouTube",
-   "YouTube subscribers"
+   "YouTube subscribers",
+   "1,020,000+"
   ],
   [
    "73 700+",
    "подписчиков в TikTok",
-   "TikTok followers"
+   "TikTok followers",
+   "73,700+"
   ],
   [
    "28 200+",
    "подписчиков в Instagram",
-   "Instagram followers"
+   "Instagram followers",
+   "28,200+"
   ],
   [
    "20M+",
@@ -33,15 +36,18 @@
  "blocks": [
   {
    "t": "h2",
-   "html": "О проекте"
+   "html": "О проекте",
+   "html_en": "About the project"
   },
   {
    "t": "p",
-   "html": "Vania Mania Kids — популярный детский канал на YouTube. Съёмки проходили в Дубае, Париже, Лондоне и Куршевеле, и каждая поездка становилась поводом для нового контента."
+   "html": "Vania Mania Kids — популярный детский канал на YouTube. Съёмки проходили в Дубае, Париже, Лондоне и Куршевеле, и каждая поездка становилась поводом для нового контента.",
+   "html_en": "Vania Mania Kids is a popular kids’ channel on YouTube. Shoots took place in Dubai, Paris, London and Courchevel, and every trip became a reason for new content."
   },
   {
    "t": "h2",
-   "html": "Что я сделала"
+   "html": "Что я сделала",
+   "html_en": "What I did"
   },
   {
    "t": "ul",
@@ -49,11 +55,17 @@
     "Продакшн и создание контента: от идеи ролика до монтажа",
     "Запуск рекламных кампаний",
     "Ведение аккаунтов и общение с аудиторией"
+   ],
+   "items_en": [
+    "Production and content creation: from the video idea to the edit",
+    "Launching ad campaigns",
+    "Account management and talking with the audience"
    ]
   },
   {
    "t": "h2",
-   "html": "Результаты"
+   "html": "Результаты",
+   "html_en": "Results"
   },
   {
    "t": "ul",
@@ -62,6 +74,12 @@
     "TikTok — больше 73 700 подписчиков",
     "Instagram — больше 28 200 подписчиков",
     "Больше 20 млн суммарных просмотров, вирусные Reels попали в арабские медиа"
+   ],
+   "items_en": [
+    "YouTube: over 1,020,000 subscribers",
+    "TikTok: over 73,700 followers",
+    "Instagram: over 28,200 followers",
+    "Over 20 million total views; viral Reels were picked up by Arabic media"
    ]
   }
  ],

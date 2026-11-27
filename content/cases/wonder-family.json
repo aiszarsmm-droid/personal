@@ -11,14 +11,16 @@
  "cover_logo": true,
  "numbers": [
   [
-   "60+",
-   "заказов в первый месяц TikTok Shop",
-   "orders in TikTok Shop’s first month"
+   "$4 000+",
+   "выручки TikTok Shop за 2 месяца",
+   "TikTok Shop revenue in 2 months",
+   "$4,000+"
   ],
   [
    "+1 150",
    "подписчиков в TikTok",
-   "TikTok followers"
+   "TikTok followers",
+   "+1,150"
   ],
   [
    "+970",
@@ -34,15 +36,18 @@
  "blocks": [
   {
    "t": "h2",
-   "html": "Задача"
+   "html": "Задача",
+   "html_en": "The goal"
   },
   {
    "t": "p",
-   "html": "Wonder Family продаёт товары на Amazon. Сильных соцсетей у бренда не было, поэтому всё строили с нуля: упаковку для YouTube, Instagram и TikTok, контент и путь покупателя от ролика до заказа."
+   "html": "Wonder Family продаёт товары на Amazon. Сильных соцсетей у бренда не было, поэтому всё строили с нуля: упаковку для YouTube, Instagram и TikTok, контент и путь покупателя от ролика до заказа.",
+   "html_en": "Wonder Family sells products on Amazon. The brand had no strong social media, so we built everything from scratch: branding for YouTube, Instagram and TikTok, the content, and the buyer’s path from a video to an order."
   },
   {
    "t": "h2",
-   "html": "Что я сделала"
+   "html": "Что я сделала",
+   "html_en": "What I did"
   },
   {
    "t": "ul",
@@ -53,20 +58,40 @@
     "Ведение аккаунтов",
     "Запуск TikTok Shop и рекламы в Meta Ads и TikTok Ads",
     "Отслеживание продаж и конверсий через Amazon Attribution"
+   ],
+   "items_en": [
+    "A social media strategy from scratch",
+    "Content and design: Reels, posts, Stories",
+    "Shooting UGC",
+    "Account management",
+    "Launching TikTok Shop and ads on Meta Ads and TikTok Ads",
+    "Tracking sales and conversions through Amazon Attribution"
    ]
   },
   {
    "t": "h2",
-   "html": "Результаты"
+   "html": "Результаты",
+   "html_en": "Results"
   },
   {
    "t": "ul",
    "items": [
-    "60+ заказов в первый месяц работы TikTok Shop",
+    "Запустили TikTok Shop с нуля: больше $4 000 выручки за первые два месяца и 60+ заказов в первый месяц",
     "+1 150 подписчиков в TikTok",
     "+970 подписчиков в Instagram",
+    "1 500+ целевых подписчиков из США в Instagram",
+    "70 000+ охвата публикаций о товарах на Amazon и 100+ новых подписчиков с них",
     "700+ переходов через Beacons",
     "70 000+ просмотров Reels"
+   ],
+   "items_en": [
+    "Launched TikTok Shop from scratch: over $4,000 in revenue in the first two months and 60+ orders in the first month",
+    "+1,150 TikTok followers",
+    "+970 Instagram followers",
+    "1,500+ targeted US followers on Instagram",
+    "70,000+ reach on posts about Amazon products, which brought 100+ new followers",
+    "700+ clicks through Beacons",
+    "70,000+ Reels views"
    ]
   }
  ]

@@ -17,7 +17,8 @@
   [
    "1 000+",
    "просмотров каждой сторис",
-   "views on every Story"
+   "views on every Story",
+   "1,000+"
   ],
   [
    "50+",
@@ -27,25 +28,30 @@
   [
    "от $1 300",
    "стоимость одного костюма",
-   "price of one costume"
+   "price of one costume",
+   "from $1,300"
   ]
  ],
  "blocks": [
   {
    "t": "h2",
-   "html": "С чего всё началось"
+   "html": "С чего всё началось",
+   "html_en": "How it started"
   },
   {
    "t": "p",
-   "html": "В ноябре 2021 года я уже вела для Sokolworkshop таргетированную рекламу: сайт получал заявки, подписчики приходили. Но люди из рекламы не становились покупателями, а Instagram выглядел как каталог, в котором ничего не происходит."
+   "html": "В ноябре 2021 года я уже вела для Sokolworkshop таргетированную рекламу: сайт получал заявки, подписчики приходили. Но люди из рекламы не становились покупателями, а Instagram выглядел как каталог, в котором ничего не происходит.",
+   "html_en": "In November 2021 I was already running paid social for Sokolworkshop: the website was getting requests and followers were coming in. But people from the ads weren’t becoming buyers, and the Instagram looked like a catalog where nothing ever happened."
   },
   {
    "t": "p",
-   "html": "До меня у мастерской был неудачный опыт с SMM: контент без стратегии, хаотичные публикации и тишина в комментариях. Для премиального бренда это критично: костюм за $1 300 покупают у тех, кому доверяют."
+   "html": "До меня у мастерской был неудачный опыт с SMM: контент без стратегии, хаотичные публикации и тишина в комментариях. Для премиального бренда это критично: костюм за $1 300 покупают у тех, кому доверяют.",
+   "html_en": "Before me, the workshop had a bad experience with SMM: content with no strategy, random posts and silence in the comments. For a premium brand that’s critical: people buy a $1,300 costume from someone they trust."
   },
   {
    "t": "h2",
-   "html": "Что я сделала"
+   "html": "Что я сделала",
+   "html_en": "What I did"
   },
   {
    "t": "ul",
@@ -55,11 +61,19 @@
     "Начала живой диалог с аудиторией в комментариях и директе",
     "Подключила блогеров и запустила программу амбассадоров",
     "Монтировала Reels и продолжала вести таргет на заявки"
+   ],
+   "items_en": [
+    "Built the strategy and the sales funnel: from the first touch in Reels to a request to the sales team",
+    "Added UGC to the feed: photos and videos of clients in their costumes, so the profile came alive",
+    "Started real conversations with the audience in comments and DMs",
+    "Brought in bloggers and launched an ambassador program",
+    "Edited Reels and kept running paid social for requests"
    ]
   },
   {
    "t": "h2",
-   "html": "Результаты"
+   "html": "Результаты",
+   "html_en": "Results"
   },
   {
    "t": "ol",
@@ -71,7 +85,15 @@
     "Профиль стал живым благодаря UGC-контенту",
     "Заработала воронка: подписчик пишет, какой костюм ему интересен, и заявку сразу подхватывает отдел продаж"
    ],
-   "start": 1
+   "start": 1,
+   "items_en": [
+    "Engagement grew: 200+ likes, 10 saves and at least 10 comments on every post",
+    "Stories reach of 1,000+ views",
+    "Every post sent 5–10 people to the website, and the profile sent over 50 people a month",
+    "Noticeably fewer unfollows",
+    "The profile came alive thanks to UGC",
+    "The funnel started working: a follower writes which costume they want, and the sales team picks up the request right away"
+   ]
   }
  ],
  "human": true

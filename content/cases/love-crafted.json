@@ -17,7 +17,8 @@
   [
    "60 000+",
    "подписчиков к концу сотрудничества",
-   "followers by the end of our work"
+   "followers by the end of our work",
+   "60,000+"
   ],
   [
    "50M+",
@@ -27,44 +28,115 @@
   [
    "87,9M",
    "показов за 90 дней",
-   "impressions in 90 days"
+   "impressions in 90 days",
+   "87.9M"
   ]
  ],
  "blocks": [
   {
    "t": "h2",
-   "html": "Как всё начиналось"
+   "html": "Как всё начиналось",
+   "html_en": "How it started"
   },
   {
    "t": "p",
-   "html": "С января 2022 года я делала для Love&Crafted сторис, а зимой бренд доверил мне посты и Reels. Цель была простой и амбициозной: как можно больше охвата и новой аудитории. При этом каждый ролик должен был говорить на языке бренда — о любви и отношениях."
+   "html": "С января 2022 года я делала для Love&Crafted сторис, а зимой бренд доверил мне посты и Reels. Цель была простой и амбициозной: как можно больше охвата и новой аудитории. При этом каждый ролик должен был говорить на языке бренда — о любви и отношениях.",
+   "html_en": "From January 2022 I made Stories for Love&Crafted, and that winter the brand trusted me with posts and Reels too. The goal was simple and ambitious: as much reach and new audience as possible. And every video had to speak the brand’s language: love and relationships."
   },
   {
    "t": "h2",
-   "html": "Ставка на эмоции"
+   "html": "Ставка на эмоции",
+   "html_en": "Betting on emotions"
   },
   {
    "t": "p",
-   "html": "Мы строили контент вокруг эмоций и отношений: ролики, в которых зритель узнаёт себя и своего близкого человека. Украшение в них становится частью истории, а не просто товаром. Именно эта виральная модель дала основной рост."
+   "html": "Мы строили контент вокруг эмоций и отношений: ролики, в которых зритель узнаёт себя и своего близкого человека. Украшение в них становится частью истории, а не просто товаром. Именно эта виральная модель дала основной рост.",
+   "html_en": "We built the content around emotions and relationships: videos where viewers recognize themselves and their partner. The jewelry becomes part of the story, not just a product. This viral model drove most of the growth."
   },
   {
    "t": "h2",
-   "html": "Результаты"
+   "html": "Как родилась идея",
+   "html_en": "How the idea was born"
+  },
+  {
+   "t": "p",
+   "html": "Я, как и многие девушки, обожаю отправлять мужу смешные видео про отношения и отмечать его в комментариях. И подумала: почему бы не превратить эту привычку в контент? Так появились видео-миллионники. Я начала делать такие ролики одной из первых на зарубежном рынке, когда до русскоязычного они ещё не дошли.",
+   "html_en": "Like many women, I love sending my husband funny videos about relationships and tagging him in the comments. So I thought: why not turn that habit into content? That’s how the million-view videos were born. I was one of the first to make videos like this for an English-speaking audience, before they reached the Russian-speaking market."
+  },
+  {
+   "t": "h2",
+   "html": "Путь от видео к покупке",
+   "html_en": "From a video to a purchase"
+  },
+  {
+   "t": "p",
+   "html": "Многие бренды продают характеристики товара: материалы и свойства. Но в соцсетях люди покупают из-за эмоций. Поэтому контент строился вокруг двух героев: девушки в отношениях и её мужчины, который вечно гадает, что ей подарить.",
+   "html_en": "Many brands sell product specs: materials and features. But on social media people buy on emotion. So the content was built around two characters: a woman in a relationship and her partner, who never knows what to get her."
+  },
+  {
+   "t": "ol",
+   "start": 1,
+   "items": [
+    "Девушка видит смешное видео про отношения и отмечает своего парня",
+    "Заходит в аккаунт за похожими роликами и видит украшения о любви",
+    "Находит то самое украшение и отправляет его парню",
+    "Парень покупает подарок сразу или подписывается, чтобы купить его к празднику или годовщине"
+   ],
+   "items_en": [
+    "She sees a funny relationship video and tags her boyfriend",
+    "She opens the account to find similar videos and sees jewelry about love",
+    "She finds the perfect piece and sends it to him",
+    "He buys the gift right away or follows the account to buy it for a holiday or anniversary"
+   ]
+  },
+  {
+   "t": "h2",
+   "html": "Три правила виральных Reels",
+   "html_en": "Three rules for viral Reels"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "<b>Язык аудитории.</b> Никаких внутренних шуток, понятных только команде. Ролик по этому правилу набрал 2,4 млн просмотров и первым начал приводить подписчиков и клиентов",
+    "<b>Краткость.</b> Одна мысль, одна фраза, 5–10 секунд. Видео длиной 6 секунд набрало 5,9 млн просмотров",
+    "<b>Попадание в свою ЦА.</b> Любой влюблённый парень с $30–50 на подарок может купить украшение из любой точки мира"
+   ],
+   "items_en": [
+    "<b>Speak your audience’s language.</b> No inside jokes that only the team gets. A video made by this rule got 2.4 million views and was the first to bring in followers and customers",
+    "<b>Keep it short.</b> One idea, one line, 5–10 seconds. A 6-second video got 5.9 million views",
+    "<b>Hit your target audience.</b> Any guy in love with $30–50 for a gift can buy a piece from anywhere in the world"
+   ]
+  },
+  {
+   "t": "p",
+   "html": "За роликами стояла воронка: живой аккаунт, свежие актуальные с отзывами, быстрый ответ в директе, сайт с оплатой и Instagram Shop. Эмоция из Reels сразу превращалась в покупку.",
+   "html_en": "Behind the videos was a sales funnel: an active account, fresh Highlights with reviews, quick replies in DMs, a website with checkout and Instagram Shop. The emotion from a Reel turned straight into a purchase."
+  },
+  {
+   "t": "h2",
+   "html": "Результаты",
+   "html_en": "Results"
   },
   {
    "t": "ul",
    "items": [
     "Итоговый общий охват — больше 40 млн",
     "К концу сотрудничества у аккаунта было больше 60 000 подписчиков"
+   ],
+   "items_en": [
+    "Total reach: over 40 million",
+    "By the end of our work together the account had over 60,000 followers"
    ]
   },
   {
    "t": "h3",
-   "html": "Цифры на момент написания кейса"
+   "html": "Цифры на момент написания кейса",
+   "html_en": "Numbers at the time of writing"
   },
   {
    "t": "p",
-   "html": "Этот кейс я писала, пока ещё работала с брендом. Цифры ниже и скриншот статистики актуальны на тот момент, а итоговые показатели можно посмотреть в самом аккаунте Love & Crafted."
+   "html": "Этот кейс я писала, пока ещё работала с брендом. Цифры ниже и скриншот статистики актуальны на тот момент, а итоговые показатели можно посмотреть в самом аккаунте Love & Crafted. Помимо Reels бренд запускал таргет и рекламу у блогеров, так что общий результат — сумма нескольких каналов.",
+   "html_en": "I wrote this case while I was still working with the brand. The numbers and screenshot below are from that time; the final numbers can be seen on the Love & Crafted account itself. Besides Reels, the brand also ran paid social and influencer ads, so the overall result comes from several channels."
   },
   {
    "t": "ul",
@@ -73,6 +145,12 @@
     "Больше 64 000 подписчиков",
     "За 90 дней, с 25 марта по 22 июня: 42,9 млн охваченных аккаунтов и 87,9 млн показов",
     "За тот же период +10 083 новые подписки, аудитория выросла на 22,7%"
+   ],
+   "items_en": [
+    "Over 50,000,000 Reels views",
+    "Over 64,000 followers",
+    "In 90 days, March 25 to June 22: 42.9 million accounts reached and 87.9 million impressions",
+    "In the same period, +10,083 new follows and 22.7% audience growth"
    ]
   },
   {
@@ -82,6 +160,14 @@
    "h": 1358,
    "cap": "Статистика Instagram за 90 дней: охват, показы и прирост подписчиков",
    "cap_en": "Instagram insights for 90 days: reach, impressions and follower growth"
+  },
+  {
+   "t": "img",
+   "src": "assets/cases/love-crafted/stats-2.jpg",
+   "w": 700,
+   "h": 1029,
+   "cap": "Взаимодействия с контентом за 90 дней: 2,77 млн, из них 2,51 млн — с Reels",
+   "cap_en": "Content interactions in 90 days: 2.77 million, 2.51 million of them from Reels"
   }
  ],
  "human": true

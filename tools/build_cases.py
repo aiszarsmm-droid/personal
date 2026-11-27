@@ -94,9 +94,27 @@ def render_blocks(blocks, src_url=None):
             gallery.append(b)
             continue
         if t == "shots" and all(not x.startswith("http") for x in b["srcs"]):
-            # images were copied into the site: show them in place
+            # screenshots copied into the site, shown in place with their captions
+            flush()
+            sizes = b.get("sizes") or [[0, 0]] * len(b["srcs"])
+            caps = b.get("caps", [])
+            caps_en = b.get("caps_en", [])
+            per = len(caps) == len(b["srcs"]) and len(caps) > 1
+            tall = all(h > w * 1.15 for w, h in sizes)
+            cls = "gallery gallery--tall" if tall else "gallery"
+            if len(b["srcs"]) == 1:
+                cls += " gallery--one"
+            figs = ""
             for i, x in enumerate(b["srcs"]):
-                gallery.append({"src": x, "w": b.get("sizes", [[0, 0]] * 99)[i][0], "h": b.get("sizes", [[0, 0]] * 99)[i][1]})
+                cap = ""
+                if per:
+                    cap = f'<figcaption{en(caps_en[i] if i < len(caps_en) else "")}>{links_external(caps[i])}</figcaption>'
+                figs += (f'<figure><button type="button" class="shot" aria-label="Открыть изображение" data-en-aria-label="Open image">'
+                         f'<img src="{esc(rel(x))}" width="{sizes[i][0]}" height="{sizes[i][1]}" loading="lazy" alt=""></button>{cap}</figure>')
+            out.append(f'<div class="{cls}">{figs}</div>')
+            if caps and not per:
+                for i, c in enumerate(caps):
+                    out.append(f'<p class="gallery__cap"{en(caps_en[i] if i < len(caps_en) else "")}>{links_external(c)}</p>')
             continue
         flush()
         if t == "shots":
@@ -105,15 +123,17 @@ def render_blocks(blocks, src_url=None):
         if t == "video":
             out.append(shotref([b["cap"]] if b.get("cap") else [], 1, b["url"], video=True))
             continue
+        e = en(links_external(b["html_en"])) if b.get("html_en") else ""
         if t in ("h2", "h3"):
-            out.append(f"<{t}>{links_external(b['html'])}</{t}>")
+            out.append(f"<{t}{e}>{links_external(b['html'])}</{t}>")
         elif t == "p":
-            out.append(f"<p>{links_external(b['html'])}</p>")
+            out.append(f"<p{e}>{links_external(b['html'])}</p>")
         elif t == "quote":
-            out.append(f"<blockquote><p>{links_external(b['html'])}</p></blockquote>")
+            out.append(f"<blockquote><p{e}>{links_external(b['html'])}</p></blockquote>")
         elif t in ("ul", "ol"):
             start = f' start="{b["start"]}"' if t == "ol" and b.get("start", 1) != 1 else ""
-            items = "".join(f"<li>{links_external(i)}</li>" for i in b["items"])
+            ie = b.get("items_en", [])
+            items = "".join(f"<li{en(links_external(ie[j])) if j < len(ie) else ''}>{links_external(i)}</li>" for j, i in enumerate(b["items"]))
             out.append(f"<{t}{start}>{items}</{t}>")
     flush()
     return "\n".join(out)
@@ -121,7 +141,7 @@ def render_blocks(blocks, src_url=None):
 
 def page(slug, c, others):
     numbers = "".join(
-        f'<li><b>{esc(v)}</b><span{en(l_en)}>{esc(l_ru)}</span></li>' for v, l_ru, l_en in c["numbers"]
+        f'<li><b{en(n[3]) if len(n) > 3 else ""}>{esc(n[0])}</b><span{en(n[2])}>{esc(n[1])}</span></li>' for n in c["numbers"]
     )
     brand = c.get("filter", c["name"])
     src_url = PORTFOLIO
@@ -131,7 +151,7 @@ def page(slug, c, others):
     )
     source = (
         f'<aside class="shots-note"><div><b data-en="Materials and links for this case">Материалы и ссылки по кейсу</b>'
-        f'<p data-en="Visuals, videos and account links are collected in my content portfolio. Open it and pick “{esc(brand)}” in the filter.">'
+        f'<p data-en="Visuals, videos and account links are collected in my content portfolio. Open it and pick “{esc(c.get("filter_en", brand))}” in the filter.">'
         f'Визуалы, видео и ссылки на аккаунты собраны в моём портфолио с контентом. Откройте его и выберите «{esc(brand)}» в фильтре.</p></div>'
         f'{shots_btn}</aside>'
     )
@@ -202,7 +222,6 @@ def page(slug, c, others):
   </section>
 
   <article class="wrap prose">
-    <p class="lang-note" data-en="The full case study below is in Russian. The key results above are translated."></p>
     {render_blocks(c["blocks"], src_url)}
     {source}
   </article>

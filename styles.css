@@ -779,3 +779,7 @@ html { font-variant-numeric: lining-nums; }
 @media (max-width: 640px) {
   .human__sparks { right: 14px; top: 16px; transform: scale(.8); transform-origin: top right; }
 }
+.gallery figure { display: grid; gap: 8px; align-content: start; margin: 0; }
+.gallery figcaption, .gallery__cap { font-size: .9rem; line-height: 1.5; color: var(--ink-soft); }
+.gallery__cap { text-align: center; margin-top: .6em !important; }
+.gallery--tall { grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); }

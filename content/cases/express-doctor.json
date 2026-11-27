@@ -13,7 +13,8 @@
   [
    "20 000+",
    "переходов на сайт из соцсетей",
-   "site visits from social media"
+   "site visits from social media",
+   "20,000+"
   ],
   [
    "300+",
@@ -23,7 +24,8 @@
   [
    "1 007",
    "подписчиков YouTube с нуля",
-   "YouTube subscribers from zero"
+   "YouTube subscribers from zero",
+   "1,007"
   ],
   [
    "+947",
@@ -34,11 +36,13 @@
  "blocks": [
   {
    "t": "p",
-   "html": "С 20 августа 2024 по 15 февраля 2025 года я вела соцсети Express.Doctor — платформы, где можно в любое время получить консультацию у сильных врачей из разных стран. Медицина — сложная тема для соцсетей: нужно говорить просто и при этом не терять доверия."
+   "html": "С 20 августа 2024 по 15 февраля 2025 года я вела соцсети Express.Doctor — платформы, где можно в любое время получить консультацию у сильных врачей из разных стран. Медицина — сложная тема для соцсетей: нужно говорить просто и при этом не терять доверия.",
+   "html_en": "From August 20, 2024 to February 15, 2025, I ran social media for Express.Doctor, a platform where you can see top doctors from different countries at any time. Medicine is a hard topic for social media: you need to keep it simple without losing trust."
   },
   {
    "t": "h2",
-   "html": "Что я сделала"
+   "html": "Что я сделала",
+   "html_en": "What I did"
   },
   {
    "t": "ol",
@@ -50,11 +54,20 @@
     "Писала тексты на русском и английском",
     "Публиковала сторис, посты и видео на всех площадках и монтировала ролики"
    ],
-   "start": 1
+   "start": 1,
+   "items_en": [
+    "Built the social media marketing strategy and the content strategy",
+    "Created content plans for YouTube, Instagram, Facebook, LinkedIn, Telegram and TikTok",
+    "Designed the visuals and introduced consistent branding",
+    "Defined the tone of voice and writing style from scratch",
+    "Wrote copy in Russian and English",
+    "Published Stories, posts and videos on every platform and edited the videos"
+   ]
   },
   {
    "t": "h2",
-   "html": "Рост аудитории"
+   "html": "Рост аудитории",
+   "html_en": "Audience growth"
   },
   {
    "t": "ul",
@@ -64,6 +77,13 @@
     "Telegram: с нуля до 603 подписчиков",
     "LinkedIn: с нуля до 96 подписчиков",
     "TikTok: с нуля до 61 подписчика"
+   ],
+   "items_en": [
+    "Instagram: from 611 to 1,558 followers, +947",
+    "YouTube: from zero to 1,007 subscribers",
+    "Telegram: from zero to 603 subscribers",
+    "LinkedIn: from zero to 96 followers",
+    "TikTok: from zero to 61 followers"
    ]
   },
   {
@@ -100,7 +120,8 @@
   },
   {
    "t": "h2",
-   "html": "Больше, чем публикации"
+   "html": "Больше, чем публикации",
+   "html_en": "More than posting"
   },
   {
    "t": "ul",
@@ -110,11 +131,19 @@
     "Продвигали совместные онлайн-программы с врачами",
     "Помогали врачам создавать собственный контент",
     "Запускали акции вместе с маркетологом"
+   ],
+   "items_en": [
+    "Launched paid collaborations with well-known doctors",
+    "Launched a YouTube channel from scratch together with the marketer",
+    "Promoted joint online programs with doctors",
+    "Helped doctors create their own content",
+    "Ran promotions together with the marketer"
    ]
   },
   {
    "t": "h2",
-   "html": "Результаты для бизнеса"
+   "html": "Результаты для бизнеса",
+   "html_en": "Business results"
   },
   {
    "t": "ul",
@@ -122,6 +151,11 @@
     "Больше 20 000 пользователей пришли на сайт из соцсетей: каждое действие отслеживали через UTM-метки",
     "Больше 300 клиентов пришли через соцсети",
     "Больше 20 врачей написали в соцсетях, чтобы подключиться к платформе"
+   ],
+   "items_en": [
+    "Over 20,000 people came to the website from social media; every action was tracked with UTM tags",
+    "Over 300 clients came through social media",
+    "Over 20 doctors reached out on social media to join the platform"
    ]
   },
   {
@@ -134,11 +168,13 @@
   },
   {
    "t": "h2",
-   "html": "Рубрики"
+   "html": "Рубрики",
+   "html_en": "Content sections"
   },
   {
    "t": "p",
-   "html": "Контент строился на девяти рубриках:"
+   "html": "Контент строился на девяти рубриках:",
+   "html_en": "The content was built on nine sections:"
   },
   {
    "t": "ul",
@@ -152,11 +188,23 @@
     "Советы врачей по их специализации",
     "Продвижение программ",
     "«Правда или миф»"
+   ],
+   "items_en": [
+    "Meet the doctors",
+    "Announcements and clips from interviews and podcasts",
+    "Animated Reels that explain complex medical terms in plain words",
+    "Memes about everyday life in medicine",
+    "Medical news",
+    "Treatment stories from Express.Doctor doctors",
+    "Doctors’ tips in their specialties",
+    "Promoting programs",
+    "“True or myth”"
    ]
   },
   {
    "t": "p",
-   "html": "Отзыв маркетолога проекта Полины Мозесон есть в разделе <a href=\"../#reviews\">«Отзывы»</a>."
+   "html": "Отзыв маркетолога проекта Полины Мозесон есть в разделе <a href=\"../#reviews\">«Отзывы»</a>.",
+   "html_en": "A review from the project’s marketer, Polina Mozeson, is in the <a href=\"../#reviews\">Reviews</a> section."
   }
  ]
 }
