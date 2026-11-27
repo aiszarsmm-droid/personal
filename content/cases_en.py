@@ -281,7 +281,6 @@ EN["wonder-family"] = [
     "Results",
     "Launched TikTok Shop from scratch: over $4,000 in revenue in the first two months and 60+ orders in the first month",
     "+1,150 TikTok followers",
-    "+970 Instagram followers",
     "1,500+ targeted US followers on Instagram",
     "70,000+ reach on posts about Amazon products, which brought 100+ new followers",
     "700+ clicks through Beacons",
