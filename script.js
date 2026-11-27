@@ -83,6 +83,8 @@
       mImg.src = img.getAttribute('src');
       modal.querySelector('.cmodal__media').classList.toggle('is-logo', img.classList.contains('is-logo'));
       modal.querySelector('.cmodal__meta').textContent = card.querySelector('.case__meta').textContent;
+      var human = card.querySelector('.case__human');
+      modal.querySelector('.cmodal__meta').insertAdjacentHTML('afterbegin', human ? '<span class="case__human case__human--inline">' + human.innerHTML + '</span>' : '');
       modal.querySelector('#cmodal-title').textContent = card.querySelector('h4').textContent;
       modal.querySelector('.cmodal__desc').textContent = card.querySelector(':scope > p:not([class])').textContent;
       var extra = card.querySelector('.case__extra');

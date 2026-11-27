@@ -22,6 +22,8 @@ OUT = ROOT / "cases"
 
 TG = "https://t.me/ais_zar"
 PORTFOLIO = "https://darling-baklava-a12206.netlify.app"
+HUMAN = ('<p class="case__human case__human--page"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1-5L15.5 4.5a2.1 2.1 0 013 3L8 18z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M13.5 6.5l3 3" stroke="currentColor" stroke-width="2"/></svg>'
+         '<span data-en="Made by a human before AI">Сделано человеком до ИИ</span></p>')
 
 
 def esc(s):
@@ -180,6 +182,7 @@ def page(slug, c, others):
     <div class="wrap chero__in">
       <div class="chero__text">
         <a class="back" href="../#cases" data-en="Back to all cases">Ко всем кейсам</a>
+        {HUMAN if c.get("human") else ""}
         <p class="chero__meta"{en(c.get("meta_en"))}>{esc(c["meta"])}</p>
         <h1{en(c.get("name_en"))}>{esc(c["name"])}</h1>
         <p class="chero__lead"{en(c.get("lead_en"))}>{esc(c["lead"])}</p>

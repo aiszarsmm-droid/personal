@@ -226,5 +226,6 @@
    "html": "<a href=\"http://upiteat.tilda.ws/\">upiteat.tilda.ws</a>"
   }
  ],
- "filter": "UPITEAT"
+ "filter": "UPITEAT",
+ "human": true
 }
