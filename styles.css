@@ -677,3 +677,16 @@ html { font-variant-numeric: lining-nums; }
   .lang button { min-width: 34px; height: 34px; }
   .top .btn--sm { padding: 0 14px; font-size: .85rem; min-height: 40px; }
 }
+
+/* first review: quote in the reading face, just a little larger */
+.rev--sky blockquote p { font: 400 clamp(1.1rem, 1.5vw, 1.22rem)/1.65 var(--body); }
+
+/* phones + tablets: photo right after the headline, text and buttons below */
+@media (max-width: 900px) {
+  .hero__in { row-gap: 0; }
+  .hero__text { display: contents; }
+  .hero__in > .hero__photo { order: 2; margin-top: 36px; margin-bottom: 40px; }
+  .hero__text > h1 { order: 1; }
+  .hero__text > :not(h1) { order: 3; }
+  .hero__text > .hero__lead { margin-top: 0; }
+}
