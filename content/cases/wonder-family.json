@@ -1,0 +1,73 @@
+{
+ "order": 8,
+ "name": "Wonder Family",
+ "name_en": "Wonder Family",
+ "filter": "Wonder Family",
+ "meta": "E-commerce, beauty&care, США, 2023–2024",
+ "meta_en": "E-commerce, beauty & care, USA, 2023–2024",
+ "lead": "Американский бренд товаров для Amazon. Задача: упаковать бренд для YouTube, Instagram и TikTok и сделать соцсети ещё одним каналом продаж.",
+ "lead_en": "A US brand selling on Amazon. The goal: package the brand for YouTube, Instagram and TikTok and turn social media into another sales channel.",
+ "cover": "assets/wonder-family.jpg",
+ "cover_logo": true,
+ "numbers": [
+  [
+   "60+",
+   "заказов в первый месяц TikTok Shop",
+   "orders in TikTok Shop’s first month"
+  ],
+  [
+   "+1 400",
+   "подписчиков в TikTok",
+   "TikTok followers"
+  ],
+  [
+   "+970",
+   "подписчиков в Instagram",
+   "Instagram followers"
+  ],
+  [
+   "700+",
+   "переходов через Beacons",
+   "clicks via Beacons"
+  ]
+ ],
+ "blocks": [
+  {
+   "t": "h2",
+   "html": "Задача"
+  },
+  {
+   "t": "p",
+   "html": "Wonder Family продаёт товары на Amazon. Сильных соцсетей у бренда не было, поэтому всё строили с нуля: упаковку для YouTube, Instagram и TikTok, контент и путь покупателя от ролика до заказа."
+  },
+  {
+   "t": "h2",
+   "html": "Что я сделала"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Стратегия создания и продвижения соцсетей с нуля",
+    "Контент и дизайн: Reels, посты, сторис",
+    "Съёмка UGC-контента",
+    "Ведение аккаунтов",
+    "Запуск TikTok Shop и рекламы в Meta Ads и TikTok Ads",
+    "Отслеживание продаж и конверсий через Amazon Attribution"
+   ]
+  },
+  {
+   "t": "h2",
+   "html": "Результаты"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "60+ заказов в первый месяц работы TikTok Shop",
+    "+1 400 подписчиков в TikTok",
+    "+970 подписчиков в Instagram",
+    "700+ переходов через Beacons",
+    "70 000+ просмотров Reels"
+   ]
+  }
+ ]
+}

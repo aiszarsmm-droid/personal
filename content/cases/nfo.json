@@ -1,0 +1,134 @@
+{
+ "order": 7,
+ "name": "NFO vitamins",
+ "name_en": "NFO vitamins",
+ "filter": "NFO vitamins",
+ "meta": "БАДы и витамины, UK и Германия, 2024",
+ "meta_en": "Supplements and vitamins, UK and Germany, 2024",
+ "lead": "Бренд витаминов, который выходил к англоязычной аудитории. Задача: запустить соцсети с нуля и найти рекламные связки, которые недорого приводят людей в профиль.",
+ "lead_en": "A vitamin brand entering English-speaking markets. The goal: launch social media from scratch and find ad combinations that bring people to the profile at a low cost.",
+ "cover": "assets/nfo.jpg",
+ "numbers": [
+  [
+   "35 000+",
+   "охват трёх рекламных Reels",
+   "reach of three ad Reels"
+  ],
+  [
+   "34 500+",
+   "воспроизведений",
+   "plays"
+  ],
+  [
+   "€0,26",
+   "за просмотр целевой страницы",
+   "per landing page view"
+  ],
+  [
+   "€1,99",
+   "за нового подписчика",
+   "per new follower"
+  ]
+ ],
+ "blocks": [
+  {
+   "t": "h2",
+   "html": "Задача"
+  },
+  {
+   "t": "p",
+   "html": "Соцсети NFO vitamins запускались с нуля. Нужно было показать продукт живо и по-человечески, а затем проверить рекламой, какие ролики и аудитории работают лучше всего."
+  },
+  {
+   "t": "h2",
+   "html": "Что я сделала"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Стратегия продвижения с нуля",
+    "Контент и дизайн: Reels, посты, сторис",
+    "UGC на английском языке и 21-дневный челлендж с витаминами",
+    "Работа с инфлюенсерами",
+    "Ведение аккаунта и таргетированная реклама"
+   ]
+  },
+  {
+   "t": "h2",
+   "html": "Три Reels, которые мы продвигали"
+  },
+  {
+   "t": "p",
+   "html": "Каждый ролик решал свою задачу. Тестировали аудитории в США и Великобритании, и вот что показала статистика:"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "«Join the Healthy Era This Summer!» — 10 144 охвата, 16 081 воспроизведение, 449 взаимодействий и 258 визитов в профиль по €0,41",
+    "«Struggling to stick with your health goals?» — 17 335 охвата и 4 725 воспроизведений, аудитория США",
+    "«21-Day Vitamin Challenge Results!» — 8 151 охват, 13 731 воспроизведение и 294 визита в профиль по €0,58, аудитория Великобритании"
+   ]
+  },
+  {
+   "t": "img",
+   "src": "assets/cases/nfo/stats-1.jpg",
+   "w": 1400,
+   "h": 577,
+   "cap": "Reel «Join the Healthy Era This Summer!»",
+   "cap_en": "Reel “Join the Healthy Era This Summer!”"
+  },
+  {
+   "t": "img",
+   "src": "assets/cases/nfo/stats-2.jpg",
+   "w": 1400,
+   "h": 570,
+   "cap": "Reel «Struggling to stick with your health goals?»",
+   "cap_en": "Reel “Struggling to stick with your health goals?”"
+  },
+  {
+   "t": "img",
+   "src": "assets/cases/nfo/stats-3.jpg",
+   "w": 1400,
+   "h": 570,
+   "cap": "Reel «21-Day Vitamin Challenge Results!»",
+   "cap_en": "Reel “21-Day Vitamin Challenge Results!”"
+  },
+  {
+   "t": "h2",
+   "html": "Тест рекламы на трафик"
+  },
+  {
+   "t": "p",
+   "html": "Отдельно проверили кампанию на переходы: 4 группы объявлений по регионам США, по €4,50 в день на каждую."
+  },
+  {
+   "t": "ul",
+   "items": [
+    "13 885 показов и 10 356 охваченных аккаунтов при CPM €7,54",
+    "399 просмотров целевой страницы по €0,26",
+    "Весь тест обошёлся в €104,75"
+   ]
+  },
+  {
+   "t": "img",
+   "src": "assets/cases/nfo/stats-4.jpg",
+   "w": 968,
+   "h": 538,
+   "cap": "Результаты кампании по группам штатов",
+   "cap_en": "Campaign results by state groups"
+  },
+  {
+   "t": "h2",
+   "html": "Итоги продвижения профиля"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "4 992 охвата и 258 переходов в профиль",
+    "52 новых подписчика по €1,99",
+    "68 лайков и 17 сохранений",
+    "Цена клика — €0,41"
+   ]
+  }
+ ]
+}

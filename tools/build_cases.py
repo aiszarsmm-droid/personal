@@ -21,6 +21,7 @@ SRC = ROOT / "content" / "cases"
 OUT = ROOT / "cases"
 
 TG = "https://t.me/ais_zar"
+PORTFOLIO = "https://darling-baklava-a12206.netlify.app"
 
 
 def esc(s):
@@ -52,13 +53,9 @@ def plural_shots(n):
 
 def shotref(caps, n, url, video=False):
     text = "".join(f"<p>{links_external(c)}</p>" for c in caps)
-    if video:
-        link = (f'<a class="shotref__link" href="{esc(url)}" target="_blank" rel="noopener" '
-                f'data-en="Watch the video on Vimeo">Смотреть видео на Vimeo</a>')
-    else:
-        ru, en_ = plural_shots(n)
-        link = (f'<a class="shotref__link" href="{esc(url)}" target="_blank" rel="noopener" '
-                f'data-en="View {en_} in the original">Смотреть {ru} в оригинале</a>')
+    # all case materials live in the content portfolio, filtered by brand
+    link = (f'<a class="shotref__link" href="{PORTFOLIO}" target="_blank" rel="noopener" '
+            f'data-en="See the materials in the portfolio">Материалы — в портфолио</a>')
     kind = " shotref--video" if video else ""
     return (f'<figure class="shotref{kind}"><span class="shotref__ic" aria-hidden="true"></span>'
             f'<figcaption>{text}{link}</figcaption></figure>')
@@ -84,6 +81,13 @@ def render_blocks(blocks, src_url=None):
 
     for b in blocks:
         t = b["t"]
+        if t == "img" and b.get("cap"):
+            flush()
+            out.append(
+                f'<figure class="stat"><button type="button" class="shot" aria-label="Открыть изображение" data-en-aria-label="Open image">'
+                f'<img src="{esc(rel(b["src"]))}" width="{b.get("w", "")}" height="{b.get("h", "")}" loading="lazy" alt="{esc(b["cap"])}"></button>'
+                f'<figcaption{en(b.get("cap_en"))}>{esc(b["cap"])}</figcaption></figure>')
+            continue
         if t == "img":
             gallery.append(b)
             continue
@@ -117,16 +121,17 @@ def page(slug, c, others):
     numbers = "".join(
         f'<li><b>{esc(v)}</b><span{en(l_en)}>{esc(l_ru)}</span></li>' for v, l_ru, l_en in c["numbers"]
     )
-    src_label, src_url = c.get("source", [None, None])
+    brand = c.get("filter", c["name"])
+    src_url = PORTFOLIO
     shots_btn = (
-        f'<a class="btn btn--ghost" href="{esc(src_url)}" target="_blank" rel="noopener" data-en="View the screenshots">Ознакомиться со скриншотами</a>'
-        if src_url else ""
+        f'<a class="btn btn--ghost" href="{PORTFOLIO}" target="_blank" rel="noopener" '
+        f'data-en="Materials in the portfolio">Материалы в портфолио</a>'
     )
     source = (
-        f'<aside class="shots-note"><div><b data-en="Screenshots and statistics">Скриншоты и статистика</b>'
-        f'<p data-en="Profile screenshots, stats and ad results are in the original case on {esc(src_label)}.">Скриншоты профиля, статистика и результаты рекламы в оригинале кейса на {esc(src_label)}.</p></div>'
+        f'<aside class="shots-note"><div><b data-en="Materials and links for this case">Материалы и ссылки по кейсу</b>'
+        f'<p data-en="Visuals, videos and account links are collected in my content portfolio. Open it and pick “{esc(brand)}” in the filter.">'
+        f'Визуалы, видео и ссылки на аккаунты собраны в моём портфолио с контентом. Откройте его и выберите «{esc(brand)}» в фильтре.</p></div>'
         f'{shots_btn}</aside>'
-        if src_url else ""
     )
     more = "".join(
         f'<li><a href="{esc(o)}.html"><img src="{esc(rel(oc["cover"]))}" alt="" loading="lazy">'

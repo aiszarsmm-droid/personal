@@ -30,10 +30,6 @@
    "clicks a day in Rostov within 2 weeks"
   ]
  ],
- "source": [
-  "Teletype",
-  "https://teletype.in/@ais.zar/6F2Dty42os5"
- ],
  "blocks": [
   {
    "t": "p",
@@ -143,5 +139,6 @@
    ],
    "caps": []
   }
- ]
+ ],
+ "filter": "Варикоза.Нет"
 }

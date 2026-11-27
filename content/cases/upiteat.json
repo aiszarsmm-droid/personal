@@ -29,10 +29,6 @@
    "monthly ad budget"
   ]
  ],
- "source": [
-  "Teletype",
-  "https://teletype.in/@ais.zar/6tDZV5hww"
- ],
  "blocks": [
   {
    "t": "p",
@@ -229,5 +225,6 @@
    "t": "p",
    "html": "<a href=\"http://upiteat.tilda.ws/\">upiteat.tilda.ws</a>"
   }
- ]
+ ],
+ "filter": "UPITEAT"
 }

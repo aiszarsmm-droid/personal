@@ -1,0 +1,69 @@
+{
+ "order": 6,
+ "name": "Vania Mania Kids",
+ "name_en": "Vania Mania Kids",
+ "filter": "Vania Mania Kids",
+ "meta": "Детский YouTube-бренд, ОАЭ, 2023–2025",
+ "meta_en": "Kids’ YouTube brand, UAE, 2023–2025",
+ "lead": "Семейный детский канал с миллионной аудиторией на YouTube. Задача: выстроить вокруг него сильные соцсети и привести новую аудиторию в Instagram и TikTok.",
+ "lead_en": "A family kids’ channel with a million-strong YouTube audience. The goal: build strong social media around it and bring a new audience to Instagram and TikTok.",
+ "cover": "assets/vania-mania.jpg",
+ "numbers": [
+  [
+   "1 020 000+",
+   "подписчиков на YouTube",
+   "YouTube subscribers"
+  ],
+  [
+   "73 700+",
+   "подписчиков в TikTok",
+   "TikTok followers"
+  ],
+  [
+   "28 200+",
+   "подписчиков в Instagram",
+   "Instagram followers"
+  ],
+  [
+   "20M+",
+   "суммарных просмотров",
+   "total views"
+  ]
+ ],
+ "blocks": [
+  {
+   "t": "h2",
+   "html": "О проекте"
+  },
+  {
+   "t": "p",
+   "html": "Vania Mania Kids — популярный детский канал на YouTube. Съёмки проходили в Дубае, Париже, Лондоне и Куршевеле, и каждая поездка становилась поводом для нового контента."
+  },
+  {
+   "t": "h2",
+   "html": "Что я сделала"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "Продакшн и создание контента: от идеи ролика до монтажа",
+    "Запуск рекламных кампаний",
+    "Поиск и запуск коллабораций",
+    "Ведение аккаунтов и общение с аудиторией"
+   ]
+  },
+  {
+   "t": "h2",
+   "html": "Результаты"
+  },
+  {
+   "t": "ul",
+   "items": [
+    "YouTube — больше 1 020 000 подписчиков",
+    "TikTok — больше 73 700 подписчиков",
+    "Instagram — больше 28 200 подписчиков",
+    "Больше 20 млн суммарных просмотров, вирусные Reels попали в арабские медиа"
+   ]
+  }
+ ]
+}
