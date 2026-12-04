@@ -27,7 +27,11 @@ const store = {
 
 /* ================= Время по Москве и тестовый режим ================= */
 const params = new URLSearchParams(location.search);
-if (params.get('reset') === '1') store.clear();
+if (params.get('reset') === '1') {
+  store.clear();
+  params.delete('reset'); // чтобы перезагрузка не стирала всё заново
+  try { history.replaceState(null, '', location.pathname + (params.toString() ? `?${params}` : '') + location.hash); } catch { /* ничего */ }
+}
 let offsetMs = 0;
 (function testDay() {
   const p = params.get('day');

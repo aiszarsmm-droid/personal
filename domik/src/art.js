@@ -176,7 +176,7 @@ export function drawWheel(svg, wheel) {
     const g = svgEl('g', { transform: `rotate(${a0 + step / 2 - 90})` }, rot);
     const t = svgEl('text', {
       x: 104, y: 6, 'text-anchor': 'middle', fill: SECTOR_TEXT[i % SECTOR_TEXT.length],
-      'font-family': 'Unbounded, Manrope, sans-serif', 'font-weight': 800, 'font-size': wheel[i].short.length > 8 ? 15 : 18
+      'font-family': 'Unbounded, Manrope, sans-serif', 'font-weight': 800, 'font-size': wheel[i].short.length > 9 ? 13 : wheel[i].short.length > 6 ? 15 : 18
     }, g);
     t.textContent = wheel[i].short;
     if (wheel[i].jackpot) {
