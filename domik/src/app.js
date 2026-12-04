@@ -33,8 +33,10 @@ if (params.get('reset') === '1') {
   try { history.replaceState(null, '', location.pathname + (params.toString() ? `?${params}` : '') + location.hash); } catch { /* ничего */ }
 }
 let offsetMs = 0;
+// Тест дат: ?day=15 или #day-15 (решётка работает и в предпросмотре, где параметры после ? не передаются)
+const hashDay = (location.hash.match(/^#day-(\d{1,2}|before|after)$/) || [])[1];
 (function testDay() {
-  const p = params.get('day');
+  const p = params.get('day') || hashDay;
   if (!p) return;
   const t = zonedNow(CONFIG.timezone);
   let y = CONFIG.year, m = 12, d = Number(p);
@@ -62,7 +64,10 @@ function applyName() {
   $('#heroFor').textContent = NAME ? `${NAME}, это вам 🎁` : 'Это вам 🎁';
 }
 applyName();
-window.addEventListener('hashchange', () => { NAME = clientName(); applyName(); refreshLinks(); });
+window.addEventListener('hashchange', () => {
+  if (/^#day-/.test(location.hash) || hashDay) { location.reload(); return; }
+  NAME = clientName(); applyName(); refreshLinks();
+});
 
 /* ================= Стикеры ================= */
 const STK_SIZE = { '01': [367, 407], '02': [415, 412], '03': [387, 424], '04': [386, 431], '05': [419, 418], '06': [392, 413],
