@@ -23,7 +23,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; overflow-x: clip; }
 body {
   margin: 0;
   font: 500 16px/1.55 var(--f-text);
@@ -770,3 +770,37 @@ body.reduced .stk__in { opacity: 1; transform: none; }
 }
 .gift__close { z-index: 3; }
 .gift__stk { top: 58px; pointer-events: none; }
+
+/* ---------- Полировка: выравнивание и ширина текста ---------- */
+.hero__title { white-space: nowrap; font-size: clamp(28px, 8.2vw, 72px); }
+.hero__sub, .hero__lead { max-width: 30em; }
+.lead { max-width: 36em; text-wrap: balance; }
+.about__text { max-width: 34em; }
+.about__title { margin-bottom: 6px; }
+.doorblock__text { max-width: 30em; }
+.foot__fine { max-width: 46em; }
+/* плашки: одинаковая ширина верха и низа, одна высота в ряду */
+.line { align-items: stretch; }
+.plate { grid-template-rows: auto 1fr; }
+.plate > b, .plate > span { width: 88%; min-width: 0; max-width: none; }
+.plate > span { height: 100%; }
+/* шары: одна линия, стикеры одинаково слева от ниточки */
+.ball-step__stk, .ball-step:nth-child(2) .ball-step__stk { left: calc(50% - 140px); right: auto; width: 116px; top: 6px; }
+/* бирки: ярлык над текстом, ровные ряды */
+.tags { align-items: stretch; }
+.tag { padding-top: 34px; display: flex; flex-direction: column; justify-content: space-between; }
+.tag__name { padding-right: 0; }
+.tag__may { top: 8px; right: 16px; }
+@media (min-width: 900px) {
+  .hero__title { font-size: clamp(44px, 4.6vw, 70px); }
+  .about__grid { grid-template-columns: minmax(0, 1fr) 240px; gap: 48px; align-items: center; }
+  .about__title { text-align: left; }
+  .ball-step:nth-child(2) { padding-top: 140px; }
+  .ball-step:nth-child(2)::before { height: 146px; }
+  .ball-step__stk, .ball-step:nth-child(2) .ball-step__stk { left: calc(50% - 170px); width: 130px; }
+  .arch__note { left: auto; right: calc(100% - 30px); top: 2%; transform: rotate(-8deg); align-items: flex-end; white-space: nowrap; }
+  .arch__note svg { margin: 0 -10px 0 0; }
+  .doorblock__in { justify-content: center; grid-template-columns: 150px minmax(0, 30em); }
+  .wheelstage__skater { top: auto; bottom: 0; }
+  .minisack { bottom: 0; }
+}
