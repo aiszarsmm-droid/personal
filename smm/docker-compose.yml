@@ -1,0 +1,32 @@
+# Запуск на сервере: база, платформа и адрес с https. Настройки берутся из файла .env
+services:
+  db:
+    image: postgres:17
+    restart: unless-stopped
+    environment:
+      POSTGRES_USER: smm
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Задайте DB_PASSWORD в файле .env}
+      POSTGRES_DB: smm
+    volumes: ['db:/var/lib/postgresql/data']
+    healthcheck: { test: ['CMD-SHELL', 'pg_isready -U smm'], interval: 5s, retries: 20 }
+  app:
+    build: .
+    restart: unless-stopped
+    depends_on: { db: { condition: service_healthy } }
+    environment:
+      DATABASE_URL: postgres://smm:${DB_PASSWORD}@db:5432/smm
+      APP_URL: https://${DOMAIN:?Задайте DOMAIN в файле .env}
+      APP_SECRET: ${APP_SECRET:?Задайте APP_SECRET в файле .env}
+      SETUP_CODE: ${SETUP_CODE:?Задайте SETUP_CODE в файле .env}
+      SMTP_URL: ${SMTP_URL:-}
+      MAIL_FROM: ${MAIL_FROM:-}
+      GOOGLE_SERVICE_ACCOUNT_JSON: ${GOOGLE_SERVICE_ACCOUNT_JSON:-}
+    volumes: ['data:/data']
+  web:
+    image: caddy:2
+    restart: unless-stopped
+    depends_on: [app]
+    ports: ['80:80', '443:443']
+    command: caddy reverse-proxy --from ${DOMAIN} --to app:3000
+    volumes: ['caddy:/data']
+volumes: { db: {}, data: {}, caddy: {} }
